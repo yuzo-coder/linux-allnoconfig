@@ -1,0 +1,2147 @@
+scripts/Kbuild.include:66: MAKEFILE_LIST=/opt2/linux-7.0/Makefile scripts/Kbuild.include
+scripts/Kbuild.include:67: src=
+  SYNC    include/config/auto.conf.cmd
+scripts/Kbuild.include:66: MAKEFILE_LIST=Makefile scripts/Kbuild.include
+scripts/Kbuild.include:67: src=
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./scripts/basic
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=scripts/basic
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=      scripts/basic/fixdep
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./scripts/kconfig
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=scripts/kconfig
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=scripts/kconfig/qconf-moc.cc       
+scripts/Makefile.build:446: =======================
+  HOSTCC  scripts/kconfig/conf.o
+  HOSTLD  scripts/kconfig/conf
+scripts/Kbuild.include:66: MAKEFILE_LIST=/opt2/linux-7.0/Makefile scripts/Kbuild.include
+scripts/Kbuild.include:67: src=
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/entry/syscalls
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./scripts/basic
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=scripts/basic
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=      scripts/basic/fixdep
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.asm-headers scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/include/uapi/asm
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/entry/syscalls
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/entry/syscalls/../../../../arch/x86/include/generated/uapi/asm/unistd_32.h arch/x86/entry/syscalls/../../../../arch/x86/include/generated/uapi/asm/unistd_64.h arch/x86/entry/syscalls/../../../../arch/x86/include/generated/uapi/asm/unistd_x32.h arch/x86/entry/syscalls/../../../../arch/x86/include/generated/asm/syscalls_32.h       
+scripts/Makefile.build:446: =======================
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_32.h
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_64.h
+  SYSTBL  arch/x86/include/generated/asm/syscalls_32.h
+  SYSHDR  arch/x86/include/generated/uapi/asm/unistd_x32.h
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/tools
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/tools
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=      arch/x86/tools/insn_decoder_test arch/x86/tools/insn_sanity arch/x86/tools/relocs arch/x86/tools/vdso2c
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./scripts/dtc
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.asm-headers scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/include/asm
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=scripts/dtc
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=      
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./scripts
+  HOSTCC  arch/x86/tools/relocs_32.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=scripts
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=scripts/module.lds       scripts/kallsyms scripts/sorttable
+scripts/Makefile.build:446: =======================
+  HOSTCC  arch/x86/tools/relocs_64.o
+  HOSTCC  arch/x86/tools/relocs_common.o
+  HOSTCC  arch/x86/tools/vdso2c
+  HOSTCC  scripts/kallsyms
+  HOSTCC  scripts/sorttable.o
+  HOSTCC  scripts/elf-parse.o
+  HOSTLD  scripts/sorttable
+  HOSTLD  arch/x86/tools/relocs
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./scripts/mod
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=scripts/mod
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=scripts/mod/devicetable-offsets.h scripts/mod/devicetable-offsets.s scripts/mod/elfconfig.h       scripts/mod/empty.o scripts/mod/modpost scripts/mod/mk_elfconfig
+scripts/Makefile.build:446: =======================
+  HOSTCC  scripts/mod/mk_elfconfig
+  CC      scripts/mod/empty.o
+  CC      scripts/mod/devicetable-offsets.s
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTCC  scripts/mod/sumversion.o
+  HOSTCC  scripts/mod/symsearch.o
+  HOSTLD  scripts/mod/modpost
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./.
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=.
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/bounds.s arch/x86/kernel/asm-offsets.s kernel/sched/rq-offsets.s ./.checked-atomic-arch-fallback.h ./.checked-atomic-instrumented.h ./.checked-atomic-long.h          
+scripts/Makefile.build:446: =======================
+  CC      kernel/bounds.s
+  CHKSHA1 include/linux/atomic/atomic-arch-fallback.h
+  CHKSHA1 include/linux/atomic/atomic-long.h
+  CHKSHA1 include/linux/atomic/atomic-instrumented.h
+  CC      arch/x86/kernel/asm-offsets.s
+  CC      kernel/sched/rq-offsets.s
+  CALL    scripts/checksyscalls.sh
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./.
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=.
+scripts/Makefile.build:438: real-obj-y=  init/built-in.a   arch/x86/built-in.a   kernel/built-in.a   mm/built-in.a   fs/built-in.a   security/built-in.a   block/built-in.a   io_uring/built-in.a   lib/built-in.a   arch/x86/lib/built-in.a   drivers/built-in.a   virt/built-in.a
+scripts/Makefile.build:439: subdir-builtin=arch/x86/built-in.a arch/x86/lib/built-in.a block/built-in.a drivers/built-in.a fs/built-in.a init/built-in.a io_uring/built-in.a kernel/built-in.a lib/built-in.a mm/built-in.a security/built-in.a virt/built-in.a
+scripts/Makefile.build:445: targets=kernel/bounds.s arch/x86/kernel/asm-offsets.s kernel/sched/rq-offsets.s ./.checked-atomic-arch-fallback.h ./.checked-atomic-instrumented.h ./.checked-atomic-long.h ./built-in.a     ./modules.order     
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./init
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86
+scripts/Makefile.build:438: real-obj-y=arch/x86/boot/startup/built-in.a arch/x86/entry/built-in.a arch/x86/events/built-in.a arch/x86/realmode/built-in.a arch/x86/kernel/built-in.a arch/x86/mm/built-in.a arch/x86/crypto/built-in.a arch/x86/platform/built-in.a arch/x86/net/built-in.a arch/x86/virt/built-in.a
+scripts/Makefile.build:439: subdir-builtin=arch/x86/boot/startup/built-in.a arch/x86/crypto/built-in.a arch/x86/entry/built-in.a arch/x86/events/built-in.a arch/x86/kernel/built-in.a arch/x86/mm/built-in.a arch/x86/net/built-in.a arch/x86/platform/built-in.a arch/x86/realmode/built-in.a arch/x86/virt/built-in.a
+scripts/Makefile.build:445: targets=arch/x86/built-in.a     arch/x86/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=init
+scripts/Makefile.build:438: real-obj-y=init/main.o init/version.o init/do_mounts.o init/noinitramfs.o init/calibrate.o init/init_task.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=init/built-in.a     init/modules.order init/main.o init/version.o init/do_mounts.o init/noinitramfs.o init/calibrate.o init/init_task.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./fs
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./mm
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./block
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./security
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./io_uring
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./lib
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=fs
+scripts/Makefile.build:438: real-obj-y=fs/open.o fs/read_write.o fs/file_table.o fs/super.o fs/char_dev.o fs/stat.o fs/exec.o fs/pipe.o fs/namei.o fs/fcntl.o fs/ioctl.o fs/readdir.o fs/select.o fs/dcache.o fs/inode.o fs/attr.o fs/bad_inode.o fs/file.o fs/filesystems.o fs/seq_file.o fs/xattr.o fs/libfs.o fs/fs-writeback.o fs/pnode.o fs/splice.o fs/sync.o fs/utimes.o fs/d_path.o fs/stack.o fs/fs_struct.o fs/statfs.o fs/fs_pin.o fs/namespace.o fs/fs_dirent.o fs/fs_context.o fs/fs_parser.o fs/fsopen.o fs/init.o fs/kernel_read_file.o fs/mnt_idmapping.o fs/remap_range.o fs/pidfs.o fs/nsfs.o fs/file_attr.o fs/fserror.o fs/nullfs.o fs/eventpoll.o fs/anon_inodes.o fs/signalfd.o fs/timerfd.o fs/eventfd.o fs/aio.o fs/locks.o fs/coredump.o fs/fhandle.o fs/iomap/built-in.a fs/devpts/built-in.a fs/ramfs/built-in.a fs/exportfs/built-in.a
+scripts/Makefile.build:439: subdir-builtin=fs/devpts/built-in.a fs/exportfs/built-in.a fs/iomap/built-in.a fs/ramfs/built-in.a
+scripts/Makefile.build:445: targets=fs/built-in.a     fs/modules.order fs/open.o fs/read_write.o fs/file_table.o fs/super.o fs/char_dev.o fs/stat.o fs/exec.o fs/pipe.o fs/namei.o fs/fcntl.o fs/ioctl.o fs/readdir.o fs/select.o fs/dcache.o fs/inode.o fs/attr.o fs/bad_inode.o fs/file.o fs/filesystems.o fs/seq_file.o fs/xattr.o fs/libfs.o fs/fs-writeback.o fs/pnode.o fs/splice.o fs/sync.o fs/utimes.o fs/d_path.o fs/stack.o fs/fs_struct.o fs/statfs.o fs/fs_pin.o fs/namespace.o fs/fs_dirent.o fs/fs_context.o fs/fs_parser.o fs/fsopen.o fs/init.o fs/kernel_read_file.o fs/mnt_idmapping.o fs/remap_range.o fs/pidfs.o fs/nsfs.o fs/file_attr.o fs/fserror.o fs/nullfs.o fs/eventpoll.o fs/anon_inodes.o fs/signalfd.o fs/timerfd.o fs/eventfd.o fs/aio.o fs/locks.o fs/coredump.o fs/fhandle.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=block
+scripts/Makefile.build:438: real-obj-y=block/bdev.o block/fops.o block/bio.o block/elevator.o block/blk-core.o block/blk-sysfs.o block/blk-flush.o block/blk-settings.o block/blk-ioc.o block/blk-map.o block/blk-merge.o block/blk-timeout.o block/blk-lib.o block/blk-mq.o block/blk-mq-tag.o block/blk-mq-dma.o block/blk-stat.o block/blk-mq-sysfs.o block/blk-mq-cpumap.o block/blk-mq-sched.o block/ioctl.o block/genhd.o block/ioprio.o block/badblocks.o block/partitions/built-in.a block/blk-rq-qos.o block/disk-events.o block/blk-ia-ranges.o block/early-lookup.o
+scripts/Makefile.build:439: subdir-builtin=block/partitions/built-in.a
+scripts/Makefile.build:445: targets=block/built-in.a     block/modules.order block/bdev.o block/fops.o block/bio.o block/elevator.o block/blk-core.o block/blk-sysfs.o block/blk-flush.o block/blk-settings.o block/blk-ioc.o block/blk-map.o block/blk-merge.o block/blk-timeout.o block/blk-lib.o block/blk-mq.o block/blk-mq-tag.o block/blk-mq-dma.o block/blk-stat.o block/blk-mq-sysfs.o block/blk-mq-cpumap.o block/blk-mq-sched.o block/ioctl.o block/genhd.o block/ioprio.o block/badblocks.o block/blk-rq-qos.o block/disk-events.o block/blk-ia-ranges.o block/early-lookup.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=mm
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:438: real-obj-y=mm/filemap.o mm/mempool.o mm/oom_kill.o mm/fadvise.o mm/maccess.o mm/page-writeback.o mm/folio-compat.o mm/readahead.o mm/swap.o mm/truncate.o mm/vmscan.o mm/shrinker.o mm/shmem.o mm/util.o mm/mmzone.o mm/vmstat.o mm/backing-dev.o mm/mm_init.o mm/percpu.o mm/slab_common.o mm/compaction.o mm/show_mem.o mm/interval_tree.o mm/list_lru.o mm/workingset.o mm/debug.o mm/gup.o mm/mmap_lock.o mm/vma_init.o mm/highmem.o mm/memory.o mm/mincore.o mm/mlock.o mm/mmap.o mm/mmu_gather.o mm/mprotect.o mm/mremap.o mm/msync.o mm/page_vma_mapped.o mm/pagewalk.o mm/pgtable-generic.o mm/rmap.o mm/vmalloc.o mm/vma.o mm/vma_exec.o mm/page_alloc.o mm/page_frag_cache.o mm/init-mm.o mm/memblock.o mm/slub.o mm/madvise.o mm/dmapool.o mm/early_ioremap.o mm/secretmem.o
+scripts/Makefile.build:437: obj=security
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:438: real-obj-y=security/commoncap.o security/min_addr.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=mm/built-in.a     mm/modules.order mm/filemap.o mm/mempool.o mm/oom_kill.o mm/fadvise.o mm/maccess.o mm/page-writeback.o mm/folio-compat.o mm/readahead.o mm/swap.o mm/truncate.o mm/vmscan.o mm/shrinker.o mm/shmem.o mm/util.o mm/mmzone.o mm/vmstat.o mm/backing-dev.o mm/mm_init.o mm/percpu.o mm/slab_common.o mm/compaction.o mm/show_mem.o mm/interval_tree.o mm/list_lru.o mm/workingset.o mm/debug.o mm/gup.o mm/mmap_lock.o mm/vma_init.o mm/highmem.o mm/memory.o mm/mincore.o mm/mlock.o mm/mmap.o mm/mmu_gather.o mm/mprotect.o mm/mremap.o mm/msync.o mm/page_vma_mapped.o mm/pagewalk.o mm/pgtable-generic.o mm/rmap.o mm/vmalloc.o mm/vma.o mm/vma_exec.o mm/page_alloc.o mm/page_frag_cache.o mm/init-mm.o mm/memblock.o mm/slub.o mm/madvise.o mm/dmapool.o mm/early_ioremap.o mm/secretmem.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:445: targets=security/built-in.a     security/modules.order security/commoncap.o security/min_addr.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/lib
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=io_uring
+scripts/Makefile.build:438: real-obj-y=io_uring/io_uring.o io_uring/opdef.o io_uring/kbuf.o io_uring/rsrc.o io_uring/notif.o io_uring/tctx.o io_uring/filetable.o io_uring/rw.o io_uring/poll.o io_uring/tw.o io_uring/wait.o io_uring/eventfd.o io_uring/uring_cmd.o io_uring/openclose.o io_uring/sqpoll.o io_uring/xattr.o io_uring/nop.o io_uring/fs.o io_uring/splice.o io_uring/sync.o io_uring/msg_ring.o io_uring/advise.o io_uring/openclose.o io_uring/statx.o io_uring/timeout.o io_uring/cancel.o io_uring/waitid.o io_uring/register.o io_uring/truncate.o io_uring/memmap.o io_uring/alloc_cache.o io_uring/query.o io_uring/io-wq.o io_uring/futex.o io_uring/epoll.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=io_uring/built-in.a     io_uring/modules.order io_uring/io_uring.o io_uring/opdef.o io_uring/kbuf.o io_uring/rsrc.o io_uring/notif.o io_uring/tctx.o io_uring/filetable.o io_uring/rw.o io_uring/poll.o io_uring/tw.o io_uring/wait.o io_uring/eventfd.o io_uring/uring_cmd.o io_uring/openclose.o io_uring/sqpoll.o io_uring/xattr.o io_uring/nop.o io_uring/fs.o io_uring/splice.o io_uring/sync.o io_uring/msg_ring.o io_uring/advise.o io_uring/openclose.o io_uring/statx.o io_uring/timeout.o io_uring/cancel.o io_uring/waitid.o io_uring/register.o io_uring/truncate.o io_uring/memmap.o io_uring/alloc_cache.o io_uring/query.o io_uring/io-wq.o io_uring/futex.o io_uring/epoll.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./virt
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/lib
+scripts/Makefile.build:438: real-obj-y=arch/x86/lib/msr.o arch/x86/lib/msr-reg.o arch/x86/lib/msr-reg-export.o arch/x86/lib/hweight.o arch/x86/lib/iomem.o arch/x86/lib/atomic64_32.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/lib/lib.a arch/x86/lib/built-in.a     arch/x86/lib/modules.order arch/x86/lib/msr.o arch/x86/lib/msr-reg.o arch/x86/lib/msr-reg-export.o arch/x86/lib/hweight.o arch/x86/lib/iomem.o arch/x86/lib/atomic64_32.o arch/x86/lib/atomic64_cx8_32.o arch/x86/lib/checksum_32.o arch/x86/lib/cmdline.o arch/x86/lib/cmpxchg8b_emu.o arch/x86/lib/cpu.o arch/x86/lib/delay.o arch/x86/lib/getuser.o arch/x86/lib/inat.o arch/x86/lib/insn-eval.o arch/x86/lib/insn.o arch/x86/lib/memcpy_32.o arch/x86/lib/memmove_32.o arch/x86/lib/misc.o arch/x86/lib/pc-conf-reg.o arch/x86/lib/putuser.o arch/x86/lib/string_32.o arch/x86/lib/strstr_32.o arch/x86/lib/usercopy.o arch/x86/lib/usercopy_32.o 
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=lib
+scripts/Makefile.build:438: real-obj-y=lib/lockref.o lib/bcd.o lib/sort.o lib/parser.o lib/debug_locks.o lib/random32.o lib/bust_spinlocks.o lib/kasprintf.o lib/bitmap.o lib/scatterlist.o lib/list_sort.o lib/uuid.o lib/iov_iter.o lib/clz_ctz.o lib/bsearch.o lib/find_bit.o lib/llist.o lib/lwq.o lib/memweight.o lib/kfifo.o lib/percpu-refcount.o lib/rhashtable.o lib/base64.o lib/once.o lib/refcount.o lib/rcuref.o lib/usercopy.o lib/errseq.o lib/bucket_locks.o lib/generic-radix-tree.o lib/bitmap-str.o lib/string_helpers.o lib/hexdump.o lib/kstrtox.o lib/kunit/built-in.a lib/math/built-in.a lib/crc/built-in.a lib/crypto/built-in.a lib/tests/built-in.a lib/vdso/built-in.a lib/iomap.o lib/iomap_copy.o lib/devres.o lib/bitrev.o lib/syscall.o lib/strncpy_from_user.o lib/strnlen_user.o lib/sbitmap.o lib/group_cpus.o
+scripts/Makefile.build:439: subdir-builtin=lib/crc/built-in.a lib/crypto/built-in.a lib/kunit/built-in.a lib/math/built-in.a lib/tests/built-in.a lib/vdso/built-in.a
+scripts/Makefile.build:445: targets=lib/default.bconf lib/lib.a lib/built-in.a     lib/modules.order lib/lockref.o lib/bcd.o lib/sort.o lib/parser.o lib/debug_locks.o lib/random32.o lib/bust_spinlocks.o lib/kasprintf.o lib/bitmap.o lib/scatterlist.o lib/list_sort.o lib/uuid.o lib/iov_iter.o lib/clz_ctz.o lib/bsearch.o lib/find_bit.o lib/llist.o lib/lwq.o lib/memweight.o lib/kfifo.o lib/percpu-refcount.o lib/rhashtable.o lib/base64.o lib/once.o lib/refcount.o lib/rcuref.o lib/usercopy.o lib/errseq.o lib/bucket_locks.o lib/generic-radix-tree.o lib/bitmap-str.o lib/string_helpers.o lib/hexdump.o lib/kstrtox.o lib/iomap.o lib/iomap_copy.o lib/devres.o lib/bitrev.o lib/syscall.o lib/strncpy_from_user.o lib/strnlen_user.o lib/sbitmap.o lib/group_cpus.o lib/argv_split.o lib/bug.o lib/buildid.o lib/cmdline.o lib/ctype.o lib/dec_and_lock.o lib/decompress.o lib/dump_stack.o lib/earlycpio.o lib/extable.o lib/flex_proportions.o lib/idr.o lib/iomem_copy.o lib/irq_regs.o lib/is_single_threaded.o lib/klist.o lib/kobject.o lib/kobject_uevent.o lib/logic_pio.o lib/maple_tree.o lib/memcat_p.o lib/nmi_backtrace.o lib/objpool.o lib/plist.o lib/radix-tree.o lib/ratelimit.o lib/rbtree.o lib/seq_buf.o lib/siphash.o lib/string.o lib/sys_info.o lib/timerqueue.o lib/vsprintf.o lib/win_minmax.o lib/xarray.o 
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=virt
+  CC      init/main.o
+scripts/Makefile.build:438: real-obj-y=virt/lib/built-in.a
+scripts/Makefile.build:439: subdir-builtin=virt/lib/built-in.a
+scripts/Makefile.build:445: targets=virt/built-in.a     virt/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers
+scripts/Makefile.build:438: real-obj-y=drivers/cache/built-in.a drivers/bus/built-in.a drivers/video/built-in.a drivers/char/ipmi/built-in.a drivers/tty/built-in.a drivers/char/built-in.a drivers/gpu/built-in.a drivers/base/built-in.a drivers/block/built-in.a drivers/scsi/built-in.a drivers/auxdisplay/built-in.a drivers/input/built-in.a drivers/rtc/built-in.a drivers/power/built-in.a drivers/firmware/built-in.a drivers/clocksource/built-in.a drivers/platform/built-in.a drivers/virt/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/auxdisplay/built-in.a drivers/base/built-in.a drivers/block/built-in.a drivers/bus/built-in.a drivers/cache/built-in.a drivers/char/built-in.a drivers/char/ipmi/built-in.a drivers/clocksource/built-in.a drivers/firmware/built-in.a drivers/gpu/built-in.a drivers/input/built-in.a drivers/platform/built-in.a drivers/power/built-in.a drivers/rtc/built-in.a drivers/scsi/built-in.a drivers/tty/built-in.a drivers/video/built-in.a drivers/virt/built-in.a
+scripts/Makefile.build:445: targets=drivers/built-in.a     drivers/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/events
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/entry
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/boot/startup
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/events
+scripts/Makefile.build:438: real-obj-y=arch/x86/events/core.o arch/x86/events/probe.o arch/x86/events/utils.o arch/x86/events/amd/built-in.a arch/x86/events/intel/built-in.a arch/x86/events/zhaoxin/built-in.a arch/x86/events/zhaoxin/built-in.a
+scripts/Makefile.build:439: subdir-builtin=arch/x86/events/amd/built-in.a arch/x86/events/intel/built-in.a arch/x86/events/zhaoxin/built-in.a
+scripts/Makefile.build:445: targets=arch/x86/events/built-in.a     arch/x86/events/modules.order arch/x86/events/core.o arch/x86/events/probe.o arch/x86/events/utils.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/realmode
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/entry
+scripts/Makefile.build:438: real-obj-y=arch/x86/entry/entry.o arch/x86/entry/entry_32.o arch/x86/entry/syscall_32.o arch/x86/entry/vdso/built-in.a arch/x86/entry/vsyscall/built-in.a arch/x86/entry/thunk.o
+scripts/Makefile.build:439: subdir-builtin=arch/x86/entry/vdso/built-in.a arch/x86/entry/vsyscall/built-in.a
+scripts/Makefile.build:445: targets=arch/x86/entry/built-in.a     arch/x86/entry/modules.order arch/x86/entry/entry.o arch/x86/entry/entry_32.o arch/x86/entry/syscall_32.o arch/x86/entry/thunk.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel
+scripts/Kbuild.include:67: src=./block/partitions
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/boot/startup
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/boot/startup/lib.a arch/x86/boot/startup/built-in.a     arch/x86/boot/startup/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/realmode
+scripts/Makefile.build:438: real-obj-y=arch/x86/realmode/init.o arch/x86/realmode/rmpiggy.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/realmode/built-in.a     arch/x86/realmode/modules.order arch/x86/realmode/init.o arch/x86/realmode/rmpiggy.o  
+scripts/Makefile.build:446: =======================
+  CC      init/do_mounts.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/mm
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=block/partitions
+scripts/Makefile.build:438: real-obj-y=block/partitions/core.o block/partitions/msdos.o block/partitions/efi.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=block/partitions/built-in.a     block/partitions/modules.order block/partitions/core.o block/partitions/msdos.o block/partitions/efi.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./fs/iomap
+  CC      block/bdev.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/crypto
+  CC      init/noinitramfs.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform
+  CC      security/commoncap.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/mm
+scripts/Makefile.build:438: real-obj-y=arch/x86/mm/init.o arch/x86/mm/init_32.o arch/x86/mm/fault.o arch/x86/mm/ioremap.o arch/x86/mm/extable.o arch/x86/mm/mmap.o arch/x86/mm/pgtable.o arch/x86/mm/physaddr.o arch/x86/mm/tlb.o arch/x86/mm/cpu_entry_area.o arch/x86/mm/maccess.o arch/x86/mm/pgprot.o arch/x86/mm/pat/built-in.a arch/x86/mm/pgtable_32.o arch/x86/mm/iomap_32.o
+scripts/Makefile.build:439: subdir-builtin=arch/x86/mm/pat/built-in.a
+scripts/Makefile.build:445: targets=arch/x86/mm/built-in.a     arch/x86/mm/modules.order arch/x86/mm/init.o arch/x86/mm/init_32.o arch/x86/mm/fault.o arch/x86/mm/ioremap.o arch/x86/mm/extable.o arch/x86/mm/mmap.o arch/x86/mm/pgtable.o arch/x86/mm/physaddr.o arch/x86/mm/tlb.o arch/x86/mm/cpu_entry_area.o arch/x86/mm/maccess.o arch/x86/mm/pgprot.o arch/x86/mm/pgtable_32.o arch/x86/mm/iomap_32.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=fs/iomap
+scripts/Makefile.build:438: real-obj-y=fs/iomap/trace.o fs/iomap/iter.o fs/iomap/buffered-io.o fs/iomap/direct-io.o fs/iomap/ioend.o fs/iomap/fiemap.o fs/iomap/seek.o fs/iomap/bio.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=fs/iomap/built-in.a     fs/iomap/modules.order fs/iomap/trace.o fs/iomap/iter.o fs/iomap/buffered-io.o fs/iomap/direct-io.o fs/iomap/ioend.o fs/iomap/fiemap.o fs/iomap/seek.o fs/iomap/bio.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/kernel
+scripts/Makefile.build:438: real-obj-y=arch/x86/kernel/head_32.o arch/x86/kernel/head32.o arch/x86/kernel/ebda.o arch/x86/kernel/platform-quirks.o arch/x86/kernel/process_32.o arch/x86/kernel/signal.o arch/x86/kernel/signal_32.o arch/x86/kernel/traps.o arch/x86/kernel/idt.o arch/x86/kernel/irq.o arch/x86/kernel/irq_32.o arch/x86/kernel/dumpstack_32.o arch/x86/kernel/time.o arch/x86/kernel/ioport.o arch/x86/kernel/dumpstack.o arch/x86/kernel/nmi.o arch/x86/kernel/ldt.o arch/x86/kernel/setup.o arch/x86/kernel/x86_init.o arch/x86/kernel/i8259.o arch/x86/kernel/irqinit.o arch/x86/kernel/irq_work.o arch/x86/kernel/probe_roms.o arch/x86/kernel/sys_ia32.o arch/x86/kernel/bootflag.o arch/x86/kernel/e820.o arch/x86/kernel/pci-dma.o arch/x86/kernel/quirks.o arch/x86/kernel/kdebugfs.o arch/x86/kernel/alternative.o arch/x86/kernel/i8253.o arch/x86/kernel/hw_breakpoint.o arch/x86/kernel/tsc.o arch/x86/kernel/tsc_msr.o arch/x86/kernel/io_delay.o arch/x86/kernel/rtc.o arch/x86/kernel/resource.o arch/x86/kernel/irqflags.o arch/x86/kernel/static_call.o arch/x86/kernel/process.o arch/x86/kernel/fpu/built-in.a arch/x86/kernel/ptrace.o arch/x86/kernel/tls.o arch/x86/kernel/step.o arch/x86/kernel/i8237.o arch/x86/kernel/stacktrace.o arch/x86/kernel/cpu/built-in.a arch/x86/kernel/acpi/built-in.a arch/x86/kernel/reboot.o arch/x86/kernel/tsc_sync.o arch/x86/kernel/apic/built-in.a arch/x86/kernel/trace_clock.o arch/x86/kernel/kprobes/built-in.a arch/x86/kernel/doublefault_32.o arch/x86/kernel/early_printk.o arch/x86/kernel/pcspeaker.o arch/x86/kernel/perf_regs.o arch/x86/kernel/umip.o arch/x86/kernel/unwind_frame.o
+scripts/Makefile.build:439: subdir-builtin=arch/x86/kernel/acpi/built-in.a arch/x86/kernel/apic/built-in.a arch/x86/kernel/cpu/built-in.a arch/x86/kernel/fpu/built-in.a arch/x86/kernel/kprobes/built-in.a
+scripts/Makefile.build:445: targets=arch/x86/kernel/built-in.a     arch/x86/kernel/modules.order arch/x86/kernel/head_32.o arch/x86/kernel/head32.o arch/x86/kernel/ebda.o arch/x86/kernel/platform-quirks.o arch/x86/kernel/process_32.o arch/x86/kernel/signal.o arch/x86/kernel/signal_32.o arch/x86/kernel/traps.o arch/x86/kernel/idt.o arch/x86/kernel/irq.o arch/x86/kernel/irq_32.o arch/x86/kernel/dumpstack_32.o arch/x86/kernel/time.o arch/x86/kernel/ioport.o arch/x86/kernel/dumpstack.o arch/x86/kernel/nmi.o arch/x86/kernel/ldt.o arch/x86/kernel/setup.o arch/x86/kernel/x86_init.o arch/x86/kernel/i8259.o arch/x86/kernel/irqinit.o arch/x86/kernel/irq_work.o arch/x86/kernel/probe_roms.o arch/x86/kernel/sys_ia32.o arch/x86/kernel/bootflag.o arch/x86/kernel/e820.o arch/x86/kernel/pci-dma.o arch/x86/kernel/quirks.o arch/x86/kernel/kdebugfs.o arch/x86/kernel/alternative.o arch/x86/kernel/i8253.o arch/x86/kernel/hw_breakpoint.o arch/x86/kernel/tsc.o arch/x86/kernel/tsc_msr.o arch/x86/kernel/io_delay.o arch/x86/kernel/rtc.o arch/x86/kernel/resource.o arch/x86/kernel/irqflags.o arch/x86/kernel/static_call.o arch/x86/kernel/process.o arch/x86/kernel/ptrace.o arch/x86/kernel/tls.o arch/x86/kernel/step.o arch/x86/kernel/i8237.o arch/x86/kernel/stacktrace.o arch/x86/kernel/reboot.o arch/x86/kernel/tsc_sync.o arch/x86/kernel/trace_clock.o arch/x86/kernel/doublefault_32.o arch/x86/kernel/early_printk.o arch/x86/kernel/pcspeaker.o arch/x86/kernel/perf_regs.o arch/x86/kernel/umip.o arch/x86/kernel/unwind_frame.o  arch/x86/kernel/vmlinux.lds
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./fs/devpts
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/crypto
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/crypto/built-in.a     arch/x86/crypto/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/net
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/virt
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./virt/lib
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=fs/devpts
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:438: real-obj-y=fs/devpts/inode.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Kbuild.include:67: src=./fs/ramfs
+scripts/Makefile.build:445: targets=fs/devpts/built-in.a     fs/devpts/modules.order fs/devpts/inode.o  
+scripts/Makefile.build:446: =======================
+  CC      init/calibrate.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:436: =======================
+scripts/Kbuild.include:67: src=./drivers/cache
+scripts/Makefile.build:437: obj=arch/x86/net
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/net/built-in.a     arch/x86/net/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      mm/filemap.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=virt/lib
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=virt/lib/built-in.a     virt/lib/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/virt
+scripts/Makefile.build:438: real-obj-y=arch/x86/virt/svm/built-in.a arch/x86/virt/vmx/built-in.a
+scripts/Makefile.build:439: subdir-builtin=arch/x86/virt/svm/built-in.a arch/x86/virt/vmx/built-in.a
+  CC      security/min_addr.o
+scripts/Makefile.build:445: targets=arch/x86/virt/built-in.a     arch/x86/virt/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      block/fops.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform
+scripts/Makefile.build:438: real-obj-y=arch/x86/platform/atom/built-in.a arch/x86/platform/ce4100/built-in.a arch/x86/platform/efi/built-in.a arch/x86/platform/geode/built-in.a arch/x86/platform/iris/built-in.a arch/x86/platform/intel/built-in.a arch/x86/platform/intel-mid/built-in.a arch/x86/platform/intel-quark/built-in.a arch/x86/platform/olpc/built-in.a arch/x86/platform/scx200/built-in.a arch/x86/platform/ts5500/built-in.a arch/x86/platform/uv/built-in.a
+scripts/Makefile.build:439: subdir-builtin=arch/x86/platform/atom/built-in.a arch/x86/platform/ce4100/built-in.a arch/x86/platform/efi/built-in.a arch/x86/platform/geode/built-in.a arch/x86/platform/intel-mid/built-in.a arch/x86/platform/intel-quark/built-in.a arch/x86/platform/intel/built-in.a arch/x86/platform/iris/built-in.a arch/x86/platform/olpc/built-in.a arch/x86/platform/scx200/built-in.a arch/x86/platform/ts5500/built-in.a arch/x86/platform/uv/built-in.a
+  AS      arch/x86/lib/atomic64_cx8_32.o
+scripts/Makefile.build:445: targets=arch/x86/platform/built-in.a     arch/x86/platform/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./fs/exportfs
+scripts/Makefile.build:436: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:437: obj=fs/ramfs
+scripts/Makefile.build:438: real-obj-y=fs/ramfs/inode.o fs/ramfs/file-mmu.o
+scripts/Kbuild.include:67: src=./drivers/bus
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=fs/ramfs/built-in.a     fs/ramfs/modules.order fs/ramfs/inode.o fs/ramfs/file-mmu.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/cache
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/cache/built-in.a     drivers/cache/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      io_uring/io_uring.o
+  CC      block/bio.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./lib/kunit
+  CC      init/init_task.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=fs/exportfs
+scripts/Makefile.build:438: real-obj-y=fs/exportfs/expfs.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=fs/exportfs/built-in.a     fs/exportfs/modules.order fs/exportfs/expfs.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/events/amd
+scripts/Makefile.build:436: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:437: obj=drivers/bus
+scripts/Kbuild.include:67: src=./lib/math
+scripts/Makefile.build:438: real-obj-y=drivers/bus/mhi/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:439: subdir-builtin=drivers/bus/mhi/built-in.a
+scripts/Kbuild.include:67: src=./arch/x86/entry/vdso
+scripts/Makefile.build:445: targets=drivers/bus/built-in.a     drivers/bus/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      mm/mempool.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/events/intel
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/char/ipmi
+  AS      arch/x86/lib/checksum_32.o
+  AR      arch/x86/boot/startup/lib.a
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=lib/kunit
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=lib/kunit/built-in.a     lib/kunit/modules.order  
+scripts/Makefile.build:446: =======================
+  UPD     init/utsversion-tmp.h
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/entry/vsyscall
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/tty
+  AR      arch/x86/boot/startup/built-in.a
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video
+scripts/Makefile.build:438: real-obj-y=drivers/video/console/built-in.a drivers/video/backlight/built-in.a drivers/video/fbdev/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/video/backlight/built-in.a drivers/video/console/built-in.a drivers/video/fbdev/built-in.a
+scripts/Makefile.build:445: targets=drivers/video/built-in.a     drivers/video/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      block/elevator.o
+  CC      io_uring/opdef.o
+  CC      fs/open.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./lib/crypto
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/events/amd
+scripts/Makefile.build:438: real-obj-y=arch/x86/events/amd/core.o arch/x86/events/amd/lbr.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Kbuild.include:67: src=./lib/crc
+scripts/Kbuild.include:67: src=./arch/x86/events/zhaoxin
+scripts/Makefile.build:445: targets=arch/x86/events/amd/built-in.a     arch/x86/events/amd/modules.order arch/x86/events/amd/core.o arch/x86/events/amd/lbr.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/events/intel
+scripts/Makefile.build:438: real-obj-y=arch/x86/events/intel/core.o arch/x86/events/intel/bts.o arch/x86/events/intel/ds.o arch/x86/events/intel/knc.o arch/x86/events/intel/lbr.o arch/x86/events/intel/p4.o arch/x86/events/intel/p6.o arch/x86/events/intel/pt.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/events/intel/built-in.a     arch/x86/events/intel/modules.order arch/x86/events/intel/core.o arch/x86/events/intel/bts.o arch/x86/events/intel/ds.o arch/x86/events/intel/knc.o arch/x86/events/intel/lbr.o arch/x86/events/intel/p4.o arch/x86/events/intel/p6.o arch/x86/events/intel/pt.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/char
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/char/ipmi
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/char/ipmi/built-in.a     drivers/char/ipmi/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/entry/vdso
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:438: real-obj-y=arch/x86/entry/vdso/vma.o arch/x86/entry/vdso/extable.o arch/x86/entry/vdso/vdso32-setup.o arch/x86/entry/vdso/vdso32/built-in.a
+scripts/Makefile.build:437: obj=lib/math
+scripts/Makefile.build:439: subdir-builtin=arch/x86/entry/vdso/vdso32/built-in.a
+scripts/Makefile.build:438: real-obj-y=lib/math/div64.o lib/math/gcd.o lib/math/lcm.o lib/math/int_log.o lib/math/int_pow.o lib/math/int_sqrt.o lib/math/reciprocal_div.o lib/math/tests/built-in.a
+scripts/Makefile.build:439: subdir-builtin=lib/math/tests/built-in.a
+scripts/Makefile.build:445: targets=arch/x86/entry/vdso/built-in.a     arch/x86/entry/vdso/modules.order arch/x86/entry/vdso/vma.o arch/x86/entry/vdso/extable.o arch/x86/entry/vdso/vdso32-setup.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:445: targets=lib/math/built-in.a     lib/math/modules.order lib/math/div64.o lib/math/gcd.o lib/math/lcm.o lib/math/int_log.o lib/math/int_pow.o lib/math/int_sqrt.o lib/math/reciprocal_div.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./lib/tests
+scripts/Kbuild.include:67: src=./drivers/gpu
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/entry/vsyscall
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/entry/vsyscall/built-in.a     arch/x86/entry/vsyscall/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/lib/cmdline.o
+  AR      arch/x86/crypto/built-in.a
+  CC      mm/oom_kill.o
+scripts/Makefile.build:436: =======================
+  AS      arch/x86/entry/entry.o
+scripts/Makefile.build:437: obj=arch/x86/events/zhaoxin
+scripts/Makefile.build:438: real-obj-y=arch/x86/events/zhaoxin/core.o
+  CC      fs/iomap/trace.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/events/zhaoxin/built-in.a     arch/x86/events/zhaoxin/modules.order arch/x86/events/zhaoxin/core.o  
+scripts/Makefile.build:446: =======================
+  CC      fs/read_write.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=lib/crc
+scripts/Makefile.build:438: real-obj-y=lib/crc/crc32-main.o lib/crc/x86/crc32-pclmul.o lib/crc/tests/built-in.a
+scripts/Makefile.build:439: subdir-builtin=lib/crc/tests/built-in.a
+  CC      io_uring/kbuf.o
+scripts/Makefile.build:445: targets=lib/crc/built-in.a     lib/crc/modules.order lib/crc/crc32-main.o lib/crc/x86/crc32-pclmul.o  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/tty
+scripts/Makefile.build:438: real-obj-y=drivers/tty/tty_io.o drivers/tty/n_tty.o drivers/tty/tty_ioctl.o drivers/tty/tty_ldisc.o drivers/tty/tty_buffer.o drivers/tty/tty_port.o drivers/tty/tty_mutex.o drivers/tty/tty_ldsem.o drivers/tty/tty_baudrate.o drivers/tty/tty_jobctrl.o drivers/tty/n_null.o drivers/tty/pty.o drivers/tty/vt/built-in.a drivers/tty/serial/built-in.a drivers/tty/ipwireless/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/tty/ipwireless/built-in.a drivers/tty/serial/built-in.a drivers/tty/vt/built-in.a
+scripts/Makefile.build:445: targets=drivers/tty/built-in.a     drivers/tty/modules.order drivers/tty/tty_io.o drivers/tty/n_tty.o drivers/tty/tty_ioctl.o drivers/tty/tty_ldisc.o drivers/tty/tty_buffer.o drivers/tty/tty_port.o drivers/tty/tty_mutex.o drivers/tty/tty_ldsem.o drivers/tty/tty_baudrate.o drivers/tty/tty_jobctrl.o drivers/tty/n_null.o drivers/tty/pty.o  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/events/core.o
+  CC      arch/x86/realmode/init.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/base
+scripts/Makefile.build:436: =======================
+  AS      arch/x86/lib/cmpxchg8b_emu.o
+scripts/Makefile.build:437: obj=lib/tests
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=lib/tests/built-in.a     lib/tests/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/net/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:436: =======================
+scripts/Kbuild.include:67: src=./lib/vdso
+scripts/Makefile.build:437: obj=drivers/gpu
+scripts/Makefile.build:438: real-obj-y=drivers/gpu/host1x/built-in.a drivers/gpu/vga/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/gpu/host1x/built-in.a drivers/gpu/vga/built-in.a
+scripts/Makefile.build:445: targets=drivers/gpu/built-in.a     drivers/gpu/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel/fpu
+  CC      block/partitions/core.o
+  CC      mm/fadvise.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/char
+scripts/Makefile.build:438: real-obj-y=drivers/char/mem.o drivers/char/random.o drivers/char/misc.o drivers/char/agp/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/char/agp/built-in.a
+scripts/Makefile.build:445: targets=drivers/char/built-in.a     drivers/char/modules.order drivers/char/mem.o drivers/char/random.o drivers/char/misc.o  
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:67: src=./arch/x86/mm/pat
+  AR      virt/lib/built-in.a
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=lib/vdso
+scripts/Makefile.build:438: real-obj-y=lib/vdso/datastore.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=lib/vdso/built-in.a     lib/vdso/modules.order lib/vdso/datastore.o  
+  CC      lib/argv_split.o
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+  CC      arch/x86/mm/init.o
+scripts/Makefile.build:437: obj=arch/x86/kernel/fpu
+scripts/Makefile.build:438: real-obj-y=arch/x86/kernel/fpu/init.o arch/x86/kernel/fpu/bugs.o arch/x86/kernel/fpu/core.o arch/x86/kernel/fpu/regset.o arch/x86/kernel/fpu/signal.o arch/x86/kernel/fpu/xstate.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/kernel/fpu/built-in.a     arch/x86/kernel/fpu/modules.order arch/x86/kernel/fpu/init.o arch/x86/kernel/fpu/bugs.o arch/x86/kernel/fpu/core.o arch/x86/kernel/fpu/regset.o arch/x86/kernel/fpu/signal.o arch/x86/kernel/fpu/xstate.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/virt/svm
+  CC      io_uring/rsrc.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/mm/pat
+scripts/Makefile.build:438: real-obj-y=arch/x86/mm/pat/set_memory.o arch/x86/mm/pat/memtype.o arch/x86/mm/pat/memtype_interval.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/mm/pat/built-in.a     arch/x86/mm/pat/modules.order arch/x86/mm/pat/set_memory.o arch/x86/mm/pat/memtype.o arch/x86/mm/pat/memtype_interval.o  
+scripts/Makefile.build:446: =======================
+  AR      drivers/cache/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/atom
+  CC      fs/iomap/iter.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/realmode/rm
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/block
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/base
+scripts/Makefile.build:438: real-obj-y=drivers/base/component.o drivers/base/core.o drivers/base/bus.o drivers/base/dd.o drivers/base/syscore.o drivers/base/driver.o drivers/base/class.o drivers/base/platform.o drivers/base/cpu.o drivers/base/firmware.o drivers/base/init.o drivers/base/map.o drivers/base/devres.o drivers/base/attribute_container.o drivers/base/transport_class.o drivers/base/topology.o drivers/base/container.o drivers/base/property.o drivers/base/cacheinfo.o drivers/base/swnode.o drivers/base/faux.o drivers/base/power/built-in.a drivers/base/firmware_loader/built-in.a drivers/base/test/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/base/firmware_loader/built-in.a drivers/base/power/built-in.a drivers/base/test/built-in.a
+scripts/Makefile.build:445: targets=drivers/base/built-in.a     drivers/base/modules.order drivers/base/component.o drivers/base/core.o drivers/base/bus.o drivers/base/dd.o drivers/base/syscore.o drivers/base/driver.o drivers/base/class.o drivers/base/platform.o drivers/base/cpu.o drivers/base/firmware.o drivers/base/init.o drivers/base/map.o drivers/base/devres.o drivers/base/attribute_container.o drivers/base/transport_class.o drivers/base/topology.o drivers/base/container.o drivers/base/property.o drivers/base/cacheinfo.o drivers/base/swnode.o drivers/base/faux.o  
+scripts/Makefile.build:446: =======================
+  CC      fs/file_table.o
+  CC      arch/x86/lib/cpu.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/bus/mhi
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/virt/svm
+scripts/Makefile.build:438: real-obj-y=arch/x86/virt/svm/cmdline.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/virt/svm/built-in.a     arch/x86/virt/svm/modules.order arch/x86/virt/svm/cmdline.o  
+scripts/Makefile.build:446: =======================
+  CC      fs/ramfs/inode.o
+  CC      fs/devpts/inode.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/atom
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/atom/built-in.a     arch/x86/platform/atom/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/block
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/block/built-in.a     drivers/block/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/realmode/rm
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/realmode/rm/header.o arch/x86/realmode/rm/trampoline_32.o arch/x86/realmode/rm/stack.o arch/x86/realmode/rm/reboot.o arch/x86/realmode/rm/pasyms.h arch/x86/realmode/rm/realmode.lds arch/x86/realmode/rm/realmode.elf arch/x86/realmode/rm/realmode.bin arch/x86/realmode/rm/realmode.relocs arch/x86/realmode/rm/built-in.a     arch/x86/realmode/rm/modules.order  arch/x86/realmode/rm/realmode.bin arch/x86/realmode/rm/realmode.relocs
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/bus/mhi
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/bus/mhi/built-in.a     drivers/bus/mhi/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=lib/crypto
+scripts/Makefile.build:438: real-obj-y=lib/crypto/blake2s.o lib/crypto/chacha-block-generic.o lib/crypto/sha256.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=lib/crypto/built-in.a     lib/crypto/modules.order lib/crypto/blake2s.o lib/crypto/chacha-block-generic.o lib/crypto/sha256.o  
+scripts/Makefile.build:446: =======================
+  AR      lib/kunit/built-in.a
+  AR      drivers/char/ipmi/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/console
+  CC      arch/x86/events/amd/core.o
+  AR      arch/x86/entry/vsyscall/built-in.a
+  CC      arch/x86/events/probe.o
+  CC      block/blk-core.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./lib/math/tests
+  CC      arch/x86/events/intel/core.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/console
+scripts/Makefile.build:438: real-obj-y=drivers/video/console/dummycon.o drivers/video/console/vgacon.o
+scripts/Makefile.build:439: subdir-builtin=
+  CC      fs/exportfs/expfs.o
+scripts/Makefile.build:445: targets=drivers/video/console/built-in.a     drivers/video/console/modules.order drivers/video/console/dummycon.o drivers/video/console/vgacon.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/entry/vdso/vdso32
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=lib/math/tests
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=lib/math/tests/built-in.a     lib/math/tests/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/gpu/host1x
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/char/agp
+  AR      lib/tests/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/tty/vt
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./lib/crc/tests
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/base/power
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/char/agp
+scripts/Makefile.build:437: obj=drivers/gpu/host1x
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/gpu/host1x/built-in.a     drivers/gpu/host1x/modules.order  
+scripts/Makefile.build:445: targets=drivers/char/agp/built-in.a     drivers/char/agp/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/kernel/fpu/init.o
+  CC      arch/x86/events/zhaoxin/core.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=lib/crc/tests
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=lib/crc/tests/built-in.a     lib/crc/tests/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/mm/pat/set_memory.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/base/power
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/tty/vt
+scripts/Makefile.build:445: targets=drivers/base/power/built-in.a     drivers/base/power/modules.order  
+scripts/Makefile.build:438: real-obj-y=drivers/tty/vt/vt_ioctl.o drivers/tty/vt/vc_screen.o drivers/tty/vt/selection.o drivers/tty/vt/keyboard.o drivers/tty/vt/vt.o drivers/tty/vt/defkeymap.o drivers/tty/vt/consolemap.o drivers/tty/vt/consolemap_deftbl.o drivers/tty/vt/ucs.o
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/tty/vt/built-in.a     drivers/tty/vt/modules.order drivers/tty/vt/vt_ioctl.o drivers/tty/vt/vc_screen.o drivers/tty/vt/selection.o drivers/tty/vt/keyboard.o drivers/tty/vt/vt.o drivers/tty/vt/defkeymap.o drivers/tty/vt/consolemap.o drivers/tty/vt/consolemap_deftbl.o drivers/tty/vt/ucs.o  
+scripts/Makefile.build:446: =======================
+  AR      drivers/block/built-in.a
+  CC      lib/vdso/datastore.o
+  AR      arch/x86/platform/atom/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/virt/vmx
+  CC      arch/x86/virt/svm/cmdline.o
+  CC      lib/bug.o
+  CC      block/partitions/msdos.o
+  AS      arch/x86/realmode/rm/header.o
+  AR      lib/math/tests/built-in.a
+  AS      arch/x86/entry/entry_32.o
+  CC      arch/x86/events/intel/bts.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/virt/vmx
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/virt/vmx/built-in.a     arch/x86/virt/vmx/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/bus/mhi/built-in.a
+  CC      drivers/video/console/dummycon.o
+  AR      virt/built-in.a
+  CC      lib/crypto/blake2s.o
+  AR      drivers/char/agp/built-in.a
+  CC      block/blk-sysfs.o
+  AR      drivers/gpu/host1x/built-in.a
+  AR      drivers/base/power/built-in.a
+  CC      fs/super.o
+  CC      arch/x86/lib/delay.o
+  AR      lib/crc/tests/built-in.a
+  CC      drivers/tty/vt/vt_ioctl.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/gpu/vga
+  CC      fs/char_dev.o
+  AR      arch/x86/virt/vmx/built-in.a
+  CC      mm/maccess.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/gpu/vga
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/gpu/vga/built-in.a     drivers/gpu/vga/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/ce4100
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/ce4100
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/ce4100/built-in.a     arch/x86/platform/ce4100/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      lib/math/div64.o
+  CC      drivers/char/mem.o
+  CC      fs/ramfs/file-mmu.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel
+scripts/Makefile.build:438: real-obj-y=kernel/fork.o kernel/exec_domain.o kernel/panic.o kernel/cpu.o kernel/exit.o kernel/softirq.o kernel/resource.o kernel/sysctl.o kernel/capability.o kernel/ptrace.o kernel/user.o kernel/signal.o kernel/sys.o kernel/umh.o kernel/workqueue.o kernel/pid.o kernel/task_work.o kernel/extable.o kernel/params.o kernel/kthread.o kernel/sys_ni.o kernel/nsproxy.o kernel/nstree.o kernel/nscommon.o kernel/notifier.o kernel/ksysfs.o kernel/cred.o kernel/reboot.o kernel/async.o kernel/range.o kernel/smpboot.o kernel/ucount.o kernel/regset.o kernel/ksyms_common.o kernel/groups.o kernel/sched/built-in.a kernel/locking/built-in.a kernel/power/built-in.a kernel/printk/built-in.a kernel/irq/built-in.a kernel/rcu/built-in.a kernel/livepatch/built-in.a kernel/liveupdate/built-in.a kernel/dma/built-in.a kernel/entry/built-in.a kernel/unwind/built-in.a kernel/time/built-in.a kernel/futex/built-in.a kernel/dma.o kernel/up.o kernel/uid16.o kernel/kallsyms.o kernel/irq_work.o kernel/static_call.o kernel/events/built-in.a kernel/iomem.o kernel/rseq.o
+scripts/Makefile.build:439: subdir-builtin=kernel/dma/built-in.a kernel/entry/built-in.a kernel/events/built-in.a kernel/futex/built-in.a kernel/irq/built-in.a kernel/livepatch/built-in.a kernel/liveupdate/built-in.a kernel/locking/built-in.a kernel/power/built-in.a kernel/printk/built-in.a kernel/rcu/built-in.a kernel/sched/built-in.a kernel/time/built-in.a kernel/unwind/built-in.a
+scripts/Makefile.build:445: targets=kernel/config_data kernel/config_data.gz kernel/kheaders_data.tar.xz kernel/built-in.a     kernel/modules.order kernel/fork.o kernel/exec_domain.o kernel/panic.o kernel/cpu.o kernel/exit.o kernel/softirq.o kernel/resource.o kernel/sysctl.o kernel/capability.o kernel/ptrace.o kernel/user.o kernel/signal.o kernel/sys.o kernel/umh.o kernel/workqueue.o kernel/pid.o kernel/task_work.o kernel/extable.o kernel/params.o kernel/kthread.o kernel/sys_ni.o kernel/nsproxy.o kernel/nstree.o kernel/nscommon.o kernel/notifier.o kernel/ksysfs.o kernel/cred.o kernel/reboot.o kernel/async.o kernel/range.o kernel/smpboot.o kernel/ucount.o kernel/regset.o kernel/ksyms_common.o kernel/groups.o kernel/dma.o kernel/up.o kernel/uid16.o kernel/kallsyms.o kernel/irq_work.o kernel/static_call.o kernel/iomem.o kernel/rseq.o  
+scripts/Makefile.build:446: =======================
+  HOSTCC  lib/crc/gen_crc32table
+  AR      drivers/gpu/vga/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/base/firmware_loader
+  AR      drivers/bus/built-in.a
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/base/firmware_loader
+scripts/Makefile.build:438: real-obj-y=drivers/base/firmware_loader/main.o drivers/base/firmware_loader/builtin/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/base/firmware_loader/builtin/built-in.a
+scripts/Makefile.build:445: targets=drivers/base/firmware_loader/built-in.a     drivers/base/firmware_loader/modules.order drivers/base/firmware_loader/main.o  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/entry/vdso/vma.o
+  CC      arch/x86/entry/syscall_32.o
+  AR      arch/x86/platform/ce4100/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/sched
+  AR      drivers/gpu/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/base/firmware_loader/builtin
+  CC      arch/x86/entry/vdso/extable.o
+  CC      arch/x86/events/amd/lbr.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/efi
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/efi
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/efi/built-in.a     arch/x86/platform/efi/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      drivers/base/firmware_loader/main.o
+  AS      lib/crc/x86/crc32-pclmul.o
+  CC      drivers/char/random.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/base/firmware_loader/builtin
+scripts/Makefile.build:438: real-obj-y=drivers/base/firmware_loader/builtin/main.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/base/firmware_loader/builtin/built-in.a     drivers/base/firmware_loader/builtin/modules.order drivers/base/firmware_loader/builtin/main.o  
+scripts/Makefile.build:446: =======================
+  CC      lib/math/gcd.o
+  CC      drivers/base/firmware_loader/builtin/main.o
+  AS      arch/x86/realmode/rm/trampoline_32.o
+  AR      arch/x86/platform/efi/built-in.a
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/entry/vdso/vdso32
+scripts/Makefile.build:438: real-obj-y=arch/x86/entry/vdso/vdso32/vdso32-image.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/entry/vdso/vdso32/vdso32-image.c arch/x86/entry/vdso/vdso32/vdso32.so arch/x86/entry/vdso/vdso32/vdso32.so.dbg arch/x86/entry/vdso/vdso32/vdso32.lds arch/x86/entry/vdso/vdso32/note.o arch/x86/entry/vdso/vdso32/vclock_gettime.o arch/x86/entry/vdso/vdso32/vgetcpu.o arch/x86/entry/vdso/vdso32/system_call.o arch/x86/entry/vdso/vdso32/sigreturn.o arch/x86/entry/vdso/vdso32/built-in.a     arch/x86/entry/vdso/vdso32/modules.order arch/x86/entry/vdso/vdso32/vdso32-image.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/geode
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/geode
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/geode/built-in.a     arch/x86/platform/geode/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/sched
+scripts/Makefile.build:438: real-obj-y=kernel/sched/core.o kernel/sched/fair.o kernel/sched/build_policy.o kernel/sched/build_utility.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/sched/built-in.a     kernel/sched/modules.order kernel/sched/core.o kernel/sched/fair.o kernel/sched/build_policy.o kernel/sched/build_utility.o  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/platform/geode/built-in.a
+  LDS     arch/x86/entry/vdso/vdso32/vdso32.lds
+  CC      drivers/char/misc.o
+  CC      kernel/sched/core.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/iris
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/iris
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/iris/built-in.a     arch/x86/platform/iris/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      lib/math/lcm.o
+  AR      arch/x86/platform/iris/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/intel
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/intel
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/intel/built-in.a     arch/x86/platform/intel/modules.order  
+scripts/Makefile.build:446: =======================
+  AS      arch/x86/realmode/rm/stack.o
+  AS      arch/x86/entry/vdso/vdso32/note.o
+  AR      arch/x86/platform/intel/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/intel-mid
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/intel-mid
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/intel-mid/built-in.a     arch/x86/platform/intel-mid/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/platform/intel-mid/built-in.a
+  AS      arch/x86/realmode/rm/reboot.o
+  CC      arch/x86/entry/vdso/vdso32/vclock_gettime.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/intel-quark
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/intel-quark
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/intel-quark/built-in.a     arch/x86/platform/intel-quark/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/platform/intel-quark/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/olpc
+  CC      io_uring/notif.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/olpc
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/olpc/built-in.a     arch/x86/platform/olpc/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/platform/olpc/built-in.a
+  GEN     lib/crc/crc32table.h
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/scx200
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/scx200
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/scx200/built-in.a     arch/x86/platform/scx200/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      lib/crc/crc32-main.o
+  AR      arch/x86/virt/svm/built-in.a
+  AR      arch/x86/platform/scx200/built-in.a
+  AR      arch/x86/virt/built-in.a
+  PASYMS  arch/x86/realmode/rm/pasyms.h
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/ts5500
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/ts5500
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/ts5500/built-in.a     arch/x86/platform/ts5500/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      io_uring/tctx.o
+  AR      arch/x86/platform/ts5500/built-in.a
+  CC      io_uring/filetable.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/platform/uv
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/platform/uv
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/platform/uv/built-in.a     arch/x86/platform/uv/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/platform/uv/built-in.a
+  LDS     arch/x86/realmode/rm/realmode.lds
+  CC      io_uring/rw.o
+  AR      arch/x86/platform/built-in.a
+  CC      io_uring/poll.o
+  LD      arch/x86/realmode/rm/realmode.elf
+  CC      lib/math/int_log.o
+  RELOCS  arch/x86/realmode/rm/realmode.relocs
+  OBJCOPY arch/x86/realmode/rm/realmode.bin
+  CC      lib/math/int_pow.o
+  CC      lib/math/int_sqrt.o
+  CC      kernel/sched/fair.o
+  CC      kernel/sched/build_policy.o
+  CC      io_uring/tw.o
+  CC      lib/math/reciprocal_div.o
+  CC      block/blk-flush.o
+  CC      lib/crypto/chacha-block-generic.o
+  AR      drivers/base/firmware_loader/builtin/built-in.a
+  CC      lib/crypto/sha256.o
+  AS      arch/x86/lib/getuser.o
+  CC      arch/x86/kernel/fpu/bugs.o
+  GEN     arch/x86/lib/inat-tables.c
+  AR      lib/math/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/locking
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/locking
+scripts/Makefile.build:438: real-obj-y=kernel/locking/mutex.o kernel/locking/semaphore.o kernel/locking/rwsem.o kernel/locking/percpu-rwsem.o kernel/locking/rtmutex_api.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/locking/built-in.a     kernel/locking/modules.order kernel/locking/mutex.o kernel/locking/semaphore.o kernel/locking/rwsem.o kernel/locking/percpu-rwsem.o kernel/locking/rtmutex_api.o  
+scripts/Makefile.build:446: =======================
+  CC      kernel/locking/mutex.o
+  CC      arch/x86/lib/insn-eval.o
+  CC      arch/x86/kernel/fpu/core.o
+  CC      arch/x86/mm/pat/memtype.o
+  AR      lib/crc/built-in.a
+  AS      arch/x86/entry/thunk.o
+  AR      lib/vdso/built-in.a
+  CC      arch/x86/mm/pat/memtype_interval.o
+  AS      arch/x86/realmode/rmpiggy.o
+  CC      drivers/video/console/vgacon.o
+  CC      kernel/locking/semaphore.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/tty/serial
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/tty/serial
+scripts/Makefile.build:438: real-obj-y=drivers/tty/serial/8250/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/tty/serial/8250/built-in.a
+scripts/Makefile.build:445: targets=drivers/tty/serial/built-in.a     drivers/tty/serial/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/tty/serial/8250
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/tty/serial/8250
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/tty/serial/8250/built-in.a     drivers/tty/serial/8250/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/tty/serial/8250/built-in.a
+  CC      drivers/tty/vt/vc_screen.o
+  AR      arch/x86/realmode/built-in.a
+  AR      drivers/tty/serial/built-in.a
+  CC      arch/x86/entry/vdso/vdso32-setup.o
+  CC      arch/x86/entry/vdso/vdso32/vgetcpu.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/scsi
+  CC      fs/iomap/buffered-io.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/scsi
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/scsi/scsi_devinfo_tbl.c drivers/scsi/built-in.a     drivers/scsi/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      fs/exportfs/built-in.a
+  AR      drivers/scsi/built-in.a
+  CC      io_uring/wait.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/backlight
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/backlight
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/video/backlight/built-in.a     drivers/video/backlight/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      fs/stat.o
+  CC      fs/exec.o
+  AR      drivers/video/backlight/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/fbdev
+  CC      arch/x86/mm/init_32.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/fbdev
+scripts/Makefile.build:438: real-obj-y=drivers/video/fbdev/core/built-in.a drivers/video/fbdev/omap/built-in.a drivers/video/fbdev/omap2/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/video/fbdev/core/built-in.a drivers/video/fbdev/omap/built-in.a drivers/video/fbdev/omap2/built-in.a
+scripts/Makefile.build:445: targets=drivers/video/fbdev/built-in.a     drivers/video/fbdev/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/fbdev/core
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/fbdev/core
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/video/fbdev/core/built-in.a     drivers/video/fbdev/core/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/video/fbdev/core/built-in.a
+  AS      arch/x86/entry/vdso/vdso32/system_call.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/fbdev/omap
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/fbdev/omap
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/video/fbdev/omap/built-in.a     drivers/video/fbdev/omap/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/lib/insn.o
+  AR      drivers/video/fbdev/omap/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/fbdev/omap2
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/fbdev/omap2
+scripts/Makefile.build:438: real-obj-y=drivers/video/fbdev/omap2/omapfb/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/video/fbdev/omap2/omapfb/built-in.a
+scripts/Makefile.build:445: targets=drivers/video/fbdev/omap2/built-in.a     drivers/video/fbdev/omap2/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/fbdev/omap2/omapfb
+  CC      kernel/locking/rwsem.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/fbdev/omap2/omapfb
+scripts/Makefile.build:438: real-obj-y=drivers/video/fbdev/omap2/omapfb/dss/built-in.a drivers/video/fbdev/omap2/omapfb/displays/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/video/fbdev/omap2/omapfb/displays/built-in.a drivers/video/fbdev/omap2/omapfb/dss/built-in.a
+scripts/Makefile.build:445: targets=drivers/video/fbdev/omap2/omapfb/built-in.a     drivers/video/fbdev/omap2/omapfb/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/fbdev/omap2/omapfb/dss
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/fbdev/omap2/omapfb/dss
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/video/fbdev/omap2/omapfb/dss/built-in.a     drivers/video/fbdev/omap2/omapfb/dss/modules.order  
+scripts/Makefile.build:446: =======================
+  AS      arch/x86/entry/vdso/vdso32/sigreturn.o
+  AR      drivers/video/fbdev/omap2/omapfb/dss/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/video/fbdev/omap2/omapfb/displays
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/video/fbdev/omap2/omapfb/displays
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/video/fbdev/omap2/omapfb/displays/built-in.a     drivers/video/fbdev/omap2/omapfb/displays/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/video/fbdev/omap2/omapfb/displays/built-in.a
+  CC      mm/page-writeback.o
+  CC      fs/iomap/direct-io.o
+  AR      drivers/video/fbdev/omap2/omapfb/built-in.a
+  AR      drivers/video/fbdev/omap2/built-in.a
+  VDSO    arch/x86/entry/vdso/vdso32/vdso32.so.dbg
+  AR      fs/ramfs/built-in.a
+  OBJCOPY arch/x86/entry/vdso/vdso32/vdso32.so
+  AR      drivers/video/fbdev/built-in.a
+  VDSO2C  arch/x86/entry/vdso/vdso32/vdso32-image.c
+  CC      init/version.o
+  CC      block/partitions/efi.o
+  CC      arch/x86/entry/vdso/vdso32/vdso32-image.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/auxdisplay
+  CC      arch/x86/kernel/fpu/regset.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/auxdisplay
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/auxdisplay/built-in.a     drivers/auxdisplay/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      fs/pipe.o
+  AR      drivers/auxdisplay/built-in.a
+  CC      block/blk-settings.o
+  AR      fs/devpts/built-in.a
+  CC      kernel/locking/percpu-rwsem.o
+  CC      fs/namei.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/base/test
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/base/test
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/base/test/built-in.a     drivers/base/test/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      kernel/locking/rtmutex_api.o
+  AR      drivers/base/test/built-in.a
+  CC      block/blk-ioc.o
+  CC      arch/x86/events/utils.o
+  CC      block/blk-map.o
+  CC      arch/x86/mm/fault.o
+  CC      mm/folio-compat.o
+  AR      arch/x86/events/zhaoxin/built-in.a
+  CC      drivers/base/component.o
+  CC      mm/readahead.o
+  CC      mm/swap.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/power
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/power
+scripts/Makefile.build:438: real-obj-y=kernel/power/qos.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/power/built-in.a     kernel/power/modules.order kernel/power/qos.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/printk
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/printk
+scripts/Makefile.build:438: real-obj-y=kernel/printk/printk.o kernel/printk/printk_safe.o kernel/printk/nbcon.o kernel/printk/printk_ringbuffer.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/printk/built-in.a     kernel/printk/modules.order kernel/printk/printk.o kernel/printk/printk_safe.o kernel/printk/nbcon.o kernel/printk/printk_ringbuffer.o  
+scripts/Makefile.build:446: =======================
+  CC      kernel/power/qos.o
+  CC      kernel/printk/printk.o
+  CC      fs/iomap/ioend.o
+  AR      drivers/base/firmware_loader/built-in.a
+  CC      io_uring/eventfd.o
+  CC      fs/fcntl.o
+  CC      arch/x86/mm/ioremap.o
+  CC      arch/x86/mm/extable.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/tty/ipwireless
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/tty/ipwireless
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/tty/ipwireless/built-in.a     drivers/tty/ipwireless/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/tty/ipwireless/built-in.a
+  CC      drivers/tty/tty_io.o
+  CC      arch/x86/kernel/fpu/signal.o
+  CC      drivers/tty/vt/selection.o
+  AR      lib/crypto/built-in.a
+  CC      io_uring/uring_cmd.o
+  AR      arch/x86/entry/vdso/vdso32/built-in.a
+  CC      lib/buildid.o
+  AR      arch/x86/entry/vdso/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/input
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/input
+scripts/Makefile.build:438: real-obj-y=drivers/input/input.o drivers/input/input-compat.o drivers/input/input-mt.o drivers/input/input-poller.o drivers/input/ff-core.o drivers/input/touchscreen.o drivers/input/touch-overlay.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/input/built-in.a     drivers/input/modules.order drivers/input/input.o drivers/input/input-compat.o drivers/input/input-mt.o drivers/input/input-poller.o drivers/input/ff-core.o drivers/input/touchscreen.o drivers/input/touch-overlay.o  
+scripts/Makefile.build:446: =======================
+  CC      drivers/input/input.o
+  CC      arch/x86/lib/memcpy_32.o
+  AR      security/built-in.a
+  CC      drivers/input/input-compat.o
+  CC      lib/cmdline.o
+  AR      arch/x86/entry/built-in.a
+  CC      block/blk-merge.o
+  CC      drivers/tty/vt/keyboard.o
+  CC      kernel/sched/build_utility.o
+  AR      arch/x86/events/amd/built-in.a
+  CC      mm/truncate.o
+  CC      drivers/input/input-mt.o
+  CC      fs/iomap/fiemap.o
+  CC      kernel/printk/printk_safe.o
+  CC      drivers/base/core.o
+  CC      drivers/tty/n_tty.o
+  CC      lib/ctype.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/rtc
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/rtc
+scripts/Makefile.build:438: real-obj-y=drivers/rtc/lib.o drivers/rtc/rtc-mc146818-lib.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/rtc/built-in.a     drivers/rtc/modules.order drivers/rtc/lib.o drivers/rtc/rtc-mc146818-lib.o  
+scripts/Makefile.build:446: =======================
+  CC      drivers/rtc/lib.o
+  CC      drivers/rtc/rtc-mc146818-lib.o
+  CC      io_uring/openclose.o
+  CC      lib/dec_and_lock.o
+  AR      drivers/char/built-in.a
+  CC      arch/x86/mm/mmap.o
+  CC      arch/x86/kernel/fpu/xstate.o
+  CC      drivers/input/input-poller.o
+  CC      mm/vmscan.o
+  AR      arch/x86/mm/pat/built-in.a
+  AS      arch/x86/lib/memmove_32.o
+  AR      init/built-in.a
+  CC      kernel/printk/nbcon.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/irq
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/irq
+scripts/Makefile.build:438: real-obj-y=kernel/irq/irqdesc.o kernel/irq/handle.o kernel/irq/manage.o kernel/irq/spurious.o kernel/irq/resend.o kernel/irq/chip.o kernel/irq/dummychip.o kernel/irq/devres.o kernel/irq/kexec.o kernel/irq/autoprobe.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/irq/built-in.a     kernel/irq/modules.order kernel/irq/irqdesc.o kernel/irq/handle.o kernel/irq/manage.o kernel/irq/spurious.o kernel/irq/resend.o kernel/irq/chip.o kernel/irq/dummychip.o kernel/irq/devres.o kernel/irq/kexec.o kernel/irq/autoprobe.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel/cpu
+scripts/Makefile.build:436: =======================
+  CC      kernel/irq/irqdesc.o
+scripts/Makefile.build:437: obj=arch/x86/kernel/cpu
+scripts/Makefile.build:438: real-obj-y=arch/x86/kernel/cpu/cacheinfo.o arch/x86/kernel/cpu/scattered.o arch/x86/kernel/cpu/topology_common.o arch/x86/kernel/cpu/topology_ext.o arch/x86/kernel/cpu/topology_amd.o arch/x86/kernel/cpu/common.o arch/x86/kernel/cpu/rdrand.o arch/x86/kernel/cpu/match.o arch/x86/kernel/cpu/bugs.o arch/x86/kernel/cpu/aperfmperf.o arch/x86/kernel/cpu/cpuid-deps.o arch/x86/kernel/cpu/cpuid_0x2_table.o arch/x86/kernel/cpu/umwait.o arch/x86/kernel/cpu/capflags.o arch/x86/kernel/cpu/powerflags.o arch/x86/kernel/cpu/feat_ctl.o arch/x86/kernel/cpu/intel.o arch/x86/kernel/cpu/tsx.o arch/x86/kernel/cpu/amd.o arch/x86/kernel/cpu/hygon.o arch/x86/kernel/cpu/centaur.o arch/x86/kernel/cpu/transmeta.o arch/x86/kernel/cpu/zhaoxin.o arch/x86/kernel/cpu/vortex.o arch/x86/kernel/cpu/mtrr/built-in.a arch/x86/kernel/cpu/microcode/built-in.a
+scripts/Makefile.build:439: subdir-builtin=arch/x86/kernel/cpu/microcode/built-in.a arch/x86/kernel/cpu/mtrr/built-in.a
+scripts/Makefile.build:445: targets=arch/x86/kernel/cpu/capflags.c arch/x86/kernel/cpu/built-in.a     arch/x86/kernel/cpu/modules.order arch/x86/kernel/cpu/cacheinfo.o arch/x86/kernel/cpu/scattered.o arch/x86/kernel/cpu/topology_common.o arch/x86/kernel/cpu/topology_ext.o arch/x86/kernel/cpu/topology_amd.o arch/x86/kernel/cpu/common.o arch/x86/kernel/cpu/rdrand.o arch/x86/kernel/cpu/match.o arch/x86/kernel/cpu/bugs.o arch/x86/kernel/cpu/aperfmperf.o arch/x86/kernel/cpu/cpuid-deps.o arch/x86/kernel/cpu/cpuid_0x2_table.o arch/x86/kernel/cpu/umwait.o arch/x86/kernel/cpu/capflags.o arch/x86/kernel/cpu/powerflags.o arch/x86/kernel/cpu/feat_ctl.o arch/x86/kernel/cpu/intel.o arch/x86/kernel/cpu/tsx.o arch/x86/kernel/cpu/amd.o arch/x86/kernel/cpu/hygon.o arch/x86/kernel/cpu/centaur.o arch/x86/kernel/cpu/transmeta.o arch/x86/kernel/cpu/zhaoxin.o arch/x86/kernel/cpu/vortex.o  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/lib/misc.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel/cpu/mtrr
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/kernel/cpu/mtrr
+scripts/Makefile.build:438: real-obj-y=arch/x86/kernel/cpu/mtrr/mtrr.o arch/x86/kernel/cpu/mtrr/if.o arch/x86/kernel/cpu/mtrr/generic.o arch/x86/kernel/cpu/mtrr/cleanup.o arch/x86/kernel/cpu/mtrr/amd.o arch/x86/kernel/cpu/mtrr/cyrix.o arch/x86/kernel/cpu/mtrr/centaur.o arch/x86/kernel/cpu/mtrr/legacy.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/kernel/cpu/mtrr/built-in.a     arch/x86/kernel/cpu/mtrr/modules.order arch/x86/kernel/cpu/mtrr/mtrr.o arch/x86/kernel/cpu/mtrr/if.o arch/x86/kernel/cpu/mtrr/generic.o arch/x86/kernel/cpu/mtrr/cleanup.o arch/x86/kernel/cpu/mtrr/amd.o arch/x86/kernel/cpu/mtrr/cyrix.o arch/x86/kernel/cpu/mtrr/centaur.o arch/x86/kernel/cpu/mtrr/legacy.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel/cpu/microcode
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/kernel/cpu/microcode
+scripts/Makefile.build:438: real-obj-y=arch/x86/kernel/cpu/microcode/core.o arch/x86/kernel/cpu/microcode/intel.o arch/x86/kernel/cpu/microcode/amd.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/kernel/cpu/microcode/built-in.a     arch/x86/kernel/cpu/microcode/modules.order arch/x86/kernel/cpu/microcode/core.o arch/x86/kernel/cpu/microcode/intel.o arch/x86/kernel/cpu/microcode/amd.o  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/kernel/cpu/mtrr/mtrr.o
+  CC      arch/x86/kernel/cpu/microcode/core.o
+  CC      arch/x86/kernel/cpu/microcode/intel.o
+  CC      arch/x86/kernel/cpu/cacheinfo.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/power
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/power
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/power/built-in.a     drivers/power/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/power/built-in.a
+  CC      arch/x86/lib/pc-conf-reg.o
+  CC      drivers/tty/vt/vt.o
+  CC      drivers/tty/tty_ioctl.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel/acpi
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/kernel/acpi
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/kernel/acpi/built-in.a     arch/x86/kernel/acpi/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/kernel/acpi/built-in.a
+  CC      fs/iomap/seek.o
+  CC      fs/ioctl.o
+  AS      arch/x86/lib/putuser.o
+  CC      kernel/printk/printk_ringbuffer.o
+  CC      arch/x86/kernel/cpu/microcode/amd.o
+  CC      arch/x86/mm/pgtable.o
+  CC      arch/x86/kernel/cpu/scattered.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware
+scripts/Makefile.build:438: real-obj-y=drivers/firmware/dmi_scan.o drivers/firmware/memmap.o drivers/firmware/arm_ffa/built-in.a drivers/firmware/arm_scmi/built-in.a drivers/firmware/broadcom/built-in.a drivers/firmware/cirrus/built-in.a drivers/firmware/meson/built-in.a drivers/firmware/microchip/built-in.a drivers/firmware/efi/built-in.a drivers/firmware/imx/built-in.a drivers/firmware/psci/built-in.a drivers/firmware/qcom/built-in.a drivers/firmware/samsung/built-in.a drivers/firmware/smccc/built-in.a drivers/firmware/tegra/built-in.a drivers/firmware/xilinx/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/firmware/arm_ffa/built-in.a drivers/firmware/arm_scmi/built-in.a drivers/firmware/broadcom/built-in.a drivers/firmware/cirrus/built-in.a drivers/firmware/efi/built-in.a drivers/firmware/imx/built-in.a drivers/firmware/meson/built-in.a drivers/firmware/microchip/built-in.a drivers/firmware/psci/built-in.a drivers/firmware/qcom/built-in.a drivers/firmware/samsung/built-in.a drivers/firmware/smccc/built-in.a drivers/firmware/tegra/built-in.a drivers/firmware/xilinx/built-in.a
+scripts/Makefile.build:445: targets=drivers/firmware/built-in.a     drivers/firmware/modules.order drivers/firmware/dmi_scan.o drivers/firmware/memmap.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/arm_ffa
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/arm_ffa
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/arm_ffa/built-in.a     drivers/firmware/arm_ffa/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/arm_ffa/built-in.a
+  CC      io_uring/sqpoll.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/arm_scmi
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/arm_scmi
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/arm_scmi/built-in.a     drivers/firmware/arm_scmi/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/kernel/cpu/mtrr/if.o
+  AR      drivers/firmware/arm_scmi/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel/apic
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/kernel/apic
+scripts/Makefile.build:438: real-obj-y=arch/x86/kernel/apic/hw_nmi.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/kernel/apic/built-in.a     arch/x86/kernel/apic/modules.order arch/x86/kernel/apic/hw_nmi.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/broadcom
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/broadcom
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/broadcom/built-in.a     drivers/firmware/broadcom/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/kernel/apic/hw_nmi.o
+  AR      drivers/firmware/broadcom/built-in.a
+  CC      arch/x86/lib/string_32.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/cirrus
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/kernel/kprobes
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/cirrus
+scripts/Makefile.build:438: real-obj-y=drivers/firmware/cirrus/test/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/firmware/cirrus/test/built-in.a
+scripts/Makefile.build:445: targets=drivers/firmware/cirrus/built-in.a     drivers/firmware/cirrus/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/kernel/kprobes
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/kernel/kprobes/built-in.a     arch/x86/kernel/kprobes/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      arch/x86/kernel/kprobes/built-in.a
+  AS      arch/x86/kernel/head_32.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/cirrus/test
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/cirrus/test
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/cirrus/test/built-in.a     drivers/firmware/cirrus/test/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      fs/readdir.o
+  AR      block/partitions/built-in.a
+  AR      drivers/firmware/cirrus/test/built-in.a
+  AR      drivers/firmware/cirrus/built-in.a
+  CC      arch/x86/mm/physaddr.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/meson
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/meson
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/meson/built-in.a     drivers/firmware/meson/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/meson/built-in.a
+  CC      mm/shrinker.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/microchip
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/microchip
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/microchip/built-in.a     drivers/firmware/microchip/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/microchip/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/efi
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/efi
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/efi/built-in.a     drivers/firmware/efi/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/efi/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/imx
+  AR      drivers/video/console/built-in.a
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/imx
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/imx/built-in.a     drivers/firmware/imx/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/imx/built-in.a
+  AR      drivers/video/built-in.a
+  CC      lib/decompress.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/psci
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/psci
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/psci/built-in.a     drivers/firmware/psci/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      kernel/locking/built-in.a
+  AR      drivers/firmware/psci/built-in.a
+  CC      mm/shmem.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/qcom
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/qcom
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/qcom/built-in.a     drivers/firmware/qcom/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/samsung
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/samsung
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/samsung/built-in.a     drivers/firmware/samsung/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/qcom/built-in.a
+  AR      drivers/firmware/samsung/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/smccc
+scripts/Kbuild.include:67: src=./drivers/clocksource
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/smccc
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/smccc/built-in.a     drivers/firmware/smccc/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Makefile.build:437: obj=drivers/clocksource
+scripts/Makefile.build:438: real-obj-y=drivers/clocksource/i8253.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/clocksource/built-in.a     drivers/clocksource/modules.order drivers/clocksource/i8253.o  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/smccc/built-in.a
+  CC      drivers/clocksource/i8253.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/tegra
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/tegra
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/tegra/built-in.a     drivers/firmware/tegra/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/firmware/tegra/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform
+  CC      io_uring/xattr.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform
+scripts/Makefile.build:438: real-obj-y=drivers/platform/x86/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/platform/x86/built-in.a
+scripts/Makefile.build:445: targets=drivers/platform/built-in.a     drivers/platform/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/kernel/cpu/topology_common.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform/x86
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform/x86
+scripts/Makefile.build:438: real-obj-y=drivers/platform/x86/amd/built-in.a drivers/platform/x86/lenovo/built-in.a drivers/platform/x86/intel/built-in.a drivers/platform/x86/uniwill/built-in.a drivers/platform/x86/tuxedo/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/platform/x86/amd/built-in.a drivers/platform/x86/intel/built-in.a drivers/platform/x86/lenovo/built-in.a drivers/platform/x86/tuxedo/built-in.a drivers/platform/x86/uniwill/built-in.a
+scripts/Makefile.build:445: targets=drivers/platform/x86/built-in.a     drivers/platform/x86/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform/x86/amd
+  CC      fs/iomap/bio.o
+  CC      arch/x86/events/intel/ds.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform/x86/amd
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/platform/x86/amd/built-in.a     drivers/platform/x86/amd/modules.order  
+scripts/Makefile.build:446: =======================
+  COPY    drivers/tty/vt/defkeymap.c
+  AR      drivers/platform/x86/amd/built-in.a
+  CC      arch/x86/lib/strstr_32.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/firmware/xilinx
+  CC      drivers/tty/tty_ldisc.o
+  CC      arch/x86/lib/usercopy.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/firmware/xilinx
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/firmware/xilinx/built-in.a     drivers/firmware/xilinx/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      kernel/irq/handle.o
+  AR      drivers/firmware/xilinx/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform/x86/lenovo
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform/x86/lenovo
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/platform/x86/lenovo/built-in.a     drivers/platform/x86/lenovo/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      lib/dump_stack.o
+  AR      drivers/platform/x86/lenovo/built-in.a
+  CC      drivers/firmware/dmi_scan.o
+  AR      kernel/power/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform/x86/intel
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform/x86/intel
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/platform/x86/intel/built-in.a     drivers/platform/x86/intel/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/platform/x86/intel/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform/x86/uniwill
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform/x86/uniwill
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/platform/x86/uniwill/built-in.a     drivers/platform/x86/uniwill/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      drivers/input/ff-core.o
+  AR      drivers/platform/x86/uniwill/built-in.a
+  CC      drivers/firmware/memmap.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform/x86/tuxedo
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform/x86/tuxedo
+scripts/Makefile.build:438: real-obj-y=drivers/platform/x86/tuxedo/nb04/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/platform/x86/tuxedo/nb04/built-in.a
+scripts/Makefile.build:445: targets=drivers/platform/x86/tuxedo/built-in.a     drivers/platform/x86/tuxedo/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/platform/x86/tuxedo/nb04
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/platform/x86/tuxedo/nb04
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/platform/x86/tuxedo/nb04/built-in.a     drivers/platform/x86/tuxedo/nb04/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/platform/x86/tuxedo/nb04/built-in.a
+  CC      drivers/tty/tty_buffer.o
+  CC      arch/x86/kernel/head32.o
+  AR      drivers/platform/x86/tuxedo/built-in.a
+  CC      arch/x86/kernel/ebda.o
+  CC      drivers/tty/tty_port.o
+  AR      drivers/platform/x86/built-in.a
+  AR      drivers/platform/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/rcu
+  AR      drivers/rtc/built-in.a
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/rcu
+scripts/Makefile.build:438: real-obj-y=kernel/rcu/update.o kernel/rcu/sync.o kernel/rcu/srcutiny.o kernel/rcu/tiny.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/rcu/built-in.a     kernel/rcu/modules.order kernel/rcu/update.o kernel/rcu/sync.o kernel/rcu/srcutiny.o kernel/rcu/tiny.o  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/kernel/cpu/mtrr/generic.o
+  CC      kernel/rcu/sync.o
+  CC      kernel/rcu/update.o
+  CC      arch/x86/events/intel/knc.o
+  CC      kernel/rcu/srcutiny.o
+  CC      lib/earlycpio.o
+  CC      block/blk-timeout.o
+  CC      fs/select.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/virt
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/virt
+scripts/Makefile.build:438: real-obj-y=drivers/virt/vboxguest/built-in.a drivers/virt/coco/built-in.a
+scripts/Makefile.build:439: subdir-builtin=drivers/virt/coco/built-in.a drivers/virt/vboxguest/built-in.a
+scripts/Makefile.build:445: targets=drivers/virt/built-in.a     drivers/virt/modules.order  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/virt/vboxguest
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/virt/vboxguest
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/virt/vboxguest/built-in.a     drivers/virt/vboxguest/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/virt/vboxguest/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./drivers/virt/coco
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=drivers/virt/coco
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=drivers/virt/coco/built-in.a     drivers/virt/coco/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      drivers/virt/coco/built-in.a
+  AR      drivers/virt/built-in.a
+  CC      arch/x86/kernel/cpu/topology_ext.o
+  CC      arch/x86/lib/usercopy_32.o
+  CC      arch/x86/kernel/cpu/topology_amd.o
+  CC      kernel/irq/manage.o
+  CC      drivers/tty/vt/consolemap.o
+  CC      arch/x86/events/intel/lbr.o
+  CC      kernel/rcu/tiny.o
+  CC      mm/util.o
+  HOSTCC  drivers/tty/vt/conmakehash
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/livepatch
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/livepatch
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/livepatch/built-in.a     kernel/livepatch/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      kernel/livepatch/built-in.a
+  CC      fs/dcache.o
+  CC      fs/inode.o
+  CC      fs/attr.o
+  CC      fs/bad_inode.o
+  CC      fs/file.o
+  CC      arch/x86/kernel/cpu/mtrr/cleanup.o
+  CC      drivers/input/touchscreen.o
+  CC      drivers/tty/tty_mutex.o
+  AR      drivers/clocksource/built-in.a
+  CC      lib/extable.o
+  CC      arch/x86/events/intel/p4.o
+  CC      drivers/input/touch-overlay.o
+  COPY    drivers/tty/vt/ucs_width_table.h
+  CC      kernel/irq/spurious.o
+  CC      fs/filesystems.o
+  AR      arch/x86/kernel/apic/built-in.a
+  CC      io_uring/nop.o
+  COPY    drivers/tty/vt/ucs_recompose_table.h
+  CC      block/blk-lib.o
+  CC      arch/x86/kernel/platform-quirks.o
+  CC      arch/x86/events/intel/p6.o
+  CC      drivers/tty/tty_ldsem.o
+  CC      drivers/tty/tty_baudrate.o
+  CC      fs/seq_file.o
+  CC      arch/x86/kernel/cpu/mtrr/amd.o
+  CC      arch/x86/mm/tlb.o
+  CC      arch/x86/lib/msr.o
+  CC      arch/x86/kernel/cpu/mtrr/cyrix.o
+  CC      io_uring/fs.o
+  CC      io_uring/splice.o
+  COPY    drivers/tty/vt/ucs_fallback_table.h
+  AR      arch/x86/kernel/fpu/built-in.a
+  CC      io_uring/sync.o
+  CC      fs/xattr.o
+  CC      arch/x86/kernel/cpu/mtrr/centaur.o
+  CC      mm/mmzone.o
+  CC      arch/x86/mm/cpu_entry_area.o
+  CC      kernel/irq/resend.o
+  CC      kernel/irq/chip.o
+  CC      drivers/tty/tty_jobctrl.o
+  CC      lib/flex_proportions.o
+  AR      fs/iomap/built-in.a
+  CC      arch/x86/kernel/cpu/mtrr/legacy.o
+  CC      kernel/irq/dummychip.o
+  CC      fs/libfs.o
+  CC      arch/x86/kernel/process_32.o
+  CC      mm/vmstat.o
+  CC      mm/backing-dev.o
+  CC      arch/x86/mm/maccess.o
+  CC      drivers/tty/n_null.o
+  CC      fs/fs-writeback.o
+  AR      arch/x86/kernel/cpu/microcode/built-in.a
+  CC      drivers/tty/pty.o
+  CC      drivers/base/bus.o
+  CC      block/blk-mq.o
+  CC      io_uring/msg_ring.o
+  CC      drivers/tty/vt/defkeymap.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/liveupdate
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/liveupdate
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/liveupdate/built-in.a     kernel/liveupdate/modules.order  
+scripts/Makefile.build:446: =======================
+  AR      kernel/liveupdate/built-in.a
+  CC      arch/x86/mm/pgprot.o
+  CC      arch/x86/mm/pgtable_32.o
+  CC      drivers/base/dd.o
+  AS      arch/x86/lib/msr-reg.o
+  AR      kernel/rcu/built-in.a
+  CONMK   drivers/tty/vt/consolemap_deftbl.c
+  CC      mm/mm_init.o
+  CC      fs/pnode.o
+  CC      lib/idr.o
+  CC      arch/x86/lib/msr-reg-export.o
+  CC      block/blk-mq-tag.o
+  CC      arch/x86/kernel/cpu/common.o
+  CC      arch/x86/mm/iomap_32.o
+  AR      drivers/input/built-in.a
+  CC      drivers/base/syscore.o
+  CC      mm/percpu.o
+  CC      drivers/tty/vt/ucs.o
+  AR      drivers/firmware/built-in.a
+  CC      arch/x86/kernel/signal.o
+  CC      arch/x86/events/intel/pt.o
+  CC      drivers/base/driver.o
+  CC      io_uring/advise.o
+  CC      kernel/irq/devres.o
+  CC      fs/splice.o
+  CC      block/blk-mq-dma.o
+  CC      arch/x86/kernel/cpu/rdrand.o
+  AR      kernel/printk/built-in.a
+  CC      kernel/irq/kexec.o
+  CC      arch/x86/kernel/signal_32.o
+  CC      lib/iomem_copy.o
+  CC      drivers/base/class.o
+  AS      arch/x86/lib/hweight.o
+  CC      fs/sync.o
+  CC      drivers/base/platform.o
+  CC      drivers/tty/vt/consolemap_deftbl.o
+  AR      arch/x86/kernel/cpu/mtrr/built-in.a
+  CC      lib/irq_regs.o
+  CC      arch/x86/lib/iomem.o
+  CC      io_uring/statx.o
+  CC      lib/is_single_threaded.o
+  CC      arch/x86/lib/atomic64_32.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/dma
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/dma
+scripts/Makefile.build:438: real-obj-y=kernel/dma/mapping.o kernel/dma/direct.o kernel/dma/remap.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/dma/built-in.a     kernel/dma/modules.order kernel/dma/mapping.o kernel/dma/direct.o kernel/dma/remap.o  
+scripts/Makefile.build:446: =======================
+  CC      kernel/dma/mapping.o
+  CC      arch/x86/kernel/cpu/match.o
+  CC      io_uring/timeout.o
+  CC      kernel/dma/direct.o
+  CC      mm/slab_common.o
+  CC      drivers/base/cpu.o
+  CC      arch/x86/kernel/traps.o
+  CC      kernel/dma/remap.o
+  CC      io_uring/cancel.o
+  CC      lib/klist.o
+  CC      arch/x86/kernel/cpu/bugs.o
+  CC      mm/compaction.o
+  CC      lib/kobject.o
+  CC      arch/x86/lib/inat.o
+  CC      arch/x86/kernel/cpu/aperfmperf.o
+  CC      lib/kobject_uevent.o
+  CC      block/blk-stat.o
+  CC      drivers/base/firmware.o
+  CC      arch/x86/kernel/cpu/cpuid-deps.o
+  CC      fs/utimes.o
+  CC      kernel/irq/autoprobe.o
+  CC      mm/show_mem.o
+  CC      block/blk-mq-sysfs.o
+  CC      arch/x86/kernel/idt.o
+  CC      arch/x86/kernel/cpu/cpuid_0x2_table.o
+  AR      arch/x86/lib/lib.a
+  CC      fs/d_path.o
+  CC      drivers/base/init.o
+  CC      arch/x86/kernel/irq.o
+  CC      arch/x86/kernel/cpu/umwait.o
+  CC      io_uring/waitid.o
+  CC      arch/x86/kernel/irq_32.o
+  CC      io_uring/register.o
+  AR      arch/x86/mm/built-in.a
+  CC      drivers/base/map.o
+  CC      block/blk-mq-cpumap.o
+  CC      drivers/base/devres.o
+  AR      arch/x86/lib/built-in.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/entry
+  CC      arch/x86/kernel/dumpstack_32.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/entry
+scripts/Makefile.build:438: real-obj-y=kernel/entry/common.o kernel/entry/syscall-common.o kernel/entry/syscall_user_dispatch.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/entry/built-in.a     kernel/entry/modules.order kernel/entry/common.o kernel/entry/syscall-common.o kernel/entry/syscall_user_dispatch.o  
+scripts/Makefile.build:446: =======================
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/unwind
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/unwind
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/unwind/built-in.a     kernel/unwind/modules.order  
+scripts/Makefile.build:446: =======================
+  CC      kernel/entry/common.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/time
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/time
+scripts/Makefile.build:438: real-obj-y=kernel/time/time.o kernel/time/timer.o kernel/time/hrtimer.o kernel/time/sleep_timeout.o kernel/time/timekeeping.o kernel/time/ntp.o kernel/time/clocksource.o kernel/time/jiffies.o kernel/time/timer_list.o kernel/time/timeconv.o kernel/time/timecounter.o kernel/time/alarmtimer.o kernel/time/posix-timers.o kernel/time/posix-cpu-timers.o kernel/time/posix-clock.o kernel/time/itimer.o kernel/time/clockevents.o kernel/time/tick-common.o kernel/time/vsyscall.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/time/built-in.a     kernel/time/modules.order kernel/time/time.o kernel/time/timer.o kernel/time/hrtimer.o kernel/time/sleep_timeout.o kernel/time/timekeeping.o kernel/time/ntp.o kernel/time/clocksource.o kernel/time/jiffies.o kernel/time/timer_list.o kernel/time/timeconv.o kernel/time/timecounter.o kernel/time/alarmtimer.o kernel/time/posix-timers.o kernel/time/posix-cpu-timers.o kernel/time/posix-clock.o kernel/time/itimer.o kernel/time/clockevents.o kernel/time/tick-common.o kernel/time/vsyscall.o  
+scripts/Makefile.build:446: =======================
+  AR      kernel/unwind/built-in.a
+  CC      kernel/time/time.o
+  CC      kernel/time/timer.o
+  CC      kernel/time/hrtimer.o
+  CC      lib/logic_pio.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/futex
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/futex
+scripts/Makefile.build:438: real-obj-y=kernel/futex/core.o kernel/futex/syscalls.o kernel/futex/pi.o kernel/futex/requeue.o kernel/futex/waitwake.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/futex/built-in.a     kernel/futex/modules.order kernel/futex/core.o kernel/futex/syscalls.o kernel/futex/pi.o kernel/futex/requeue.o kernel/futex/waitwake.o  
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/kernel/time.o
+  CC      kernel/futex/core.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./kernel/events
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=kernel/events
+scripts/Makefile.build:438: real-obj-y=kernel/events/core.o kernel/events/ring_buffer.o kernel/events/callchain.o kernel/events/hw_breakpoint.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=kernel/events/built-in.a     kernel/events/modules.order kernel/events/core.o kernel/events/ring_buffer.o kernel/events/callchain.o kernel/events/hw_breakpoint.o  
+scripts/Makefile.build:446: =======================
+  CC      kernel/events/core.o
+  CC      kernel/events/ring_buffer.o
+  CC      kernel/futex/syscalls.o
+  CC      block/blk-mq-sched.o
+  CC      lib/maple_tree.o
+  CC      fs/stack.o
+  CC      lib/memcat_p.o
+  CC      kernel/time/sleep_timeout.o
+  CC      kernel/entry/syscall-common.o
+  CC      kernel/fork.o
+  CC      mm/interval_tree.o
+  CC      arch/x86/kernel/ioport.o
+  CC      kernel/time/timekeeping.o
+  CC      kernel/futex/pi.o
+  CC      kernel/events/callchain.o
+  CC      kernel/events/hw_breakpoint.o
+  CC      kernel/time/ntp.o
+  CC      fs/fs_struct.o
+  CC      lib/nmi_backtrace.o
+  CC      kernel/entry/syscall_user_dispatch.o
+  CC      lib/objpool.o
+  AR      drivers/tty/vt/built-in.a
+  CC      kernel/futex/requeue.o
+  CC      io_uring/truncate.o
+  AR      drivers/tty/built-in.a
+  CC      mm/list_lru.o
+  CC      kernel/time/clocksource.o
+  CC      io_uring/memmap.o
+  CC      io_uring/alloc_cache.o
+  CC      block/ioctl.o
+  AR      kernel/irq/built-in.a
+  CC      kernel/exec_domain.o
+  CC      drivers/base/attribute_container.o
+  CC      lib/plist.o
+  CC      lib/radix-tree.o
+  AR      kernel/sched/built-in.a
+  CC      drivers/base/transport_class.o
+  CC      block/genhd.o
+  CC      block/ioprio.o
+  CC      kernel/time/jiffies.o
+  AR      kernel/dma/built-in.a
+  CC      mm/workingset.o
+  CC      io_uring/query.o
+  CC      lib/ratelimit.o
+  CC      arch/x86/kernel/dumpstack.o
+  CC      drivers/base/topology.o
+  CC      kernel/time/timer_list.o
+  MKCAP   arch/x86/kernel/cpu/capflags.c
+  CC      block/badblocks.o
+  CC      block/blk-rq-qos.o
+  CC      io_uring/io-wq.o
+  CC      io_uring/futex.o
+  CC      kernel/futex/waitwake.o
+  AR      arch/x86/events/intel/built-in.a
+  CC      kernel/cpu.o
+  CC      kernel/time/timeconv.o
+  CC      kernel/panic.o
+  CC      drivers/base/container.o
+  AR      arch/x86/events/built-in.a
+  CC      lib/rbtree.o
+  CC      io_uring/epoll.o
+  CC      arch/x86/kernel/nmi.o
+  CC      mm/debug.o
+  CC      fs/statfs.o
+  CC      drivers/base/property.o
+  CC      drivers/base/cacheinfo.o
+  CC      drivers/base/swnode.o
+  CC      arch/x86/kernel/cpu/powerflags.o
+  CC      arch/x86/kernel/cpu/feat_ctl.o
+  CC      arch/x86/kernel/cpu/intel.o
+  CC      arch/x86/kernel/cpu/tsx.o
+  CC      arch/x86/kernel/ldt.o
+  CC      block/disk-events.o
+  CC      arch/x86/kernel/setup.o
+  CC      mm/gup.o
+  CC      kernel/exit.o
+  CC      block/blk-ia-ranges.o
+  CC      arch/x86/kernel/cpu/amd.o
+  CC      drivers/base/faux.o
+  CC      fs/fs_pin.o
+  CC      mm/mmap_lock.o
+  CC      arch/x86/kernel/x86_init.o
+  CC      mm/vma_init.o
+  CC      lib/seq_buf.o
+  CC      arch/x86/kernel/cpu/hygon.o
+  CC      fs/namespace.o
+  CC      block/early-lookup.o
+  CC      kernel/softirq.o
+  CC      kernel/time/timecounter.o
+  CC      mm/highmem.o
+  CC      lib/siphash.o
+  CC      mm/memory.o
+  CC      arch/x86/kernel/cpu/centaur.o
+  CC      kernel/time/alarmtimer.o
+  CC      arch/x86/kernel/cpu/transmeta.o
+  CC      kernel/resource.o
+  CC      kernel/time/posix-timers.o
+  CC      mm/mincore.o
+  CC      lib/string.o
+  CC      mm/mlock.o
+  CC      arch/x86/kernel/i8259.o
+  CC      lib/sys_info.o
+  CC      fs/fs_dirent.o
+  CC      mm/mmap.o
+  CC      kernel/sysctl.o
+  CC      kernel/time/posix-cpu-timers.o
+  AR      kernel/entry/built-in.a
+  CC      lib/timerqueue.o
+  CC      arch/x86/kernel/cpu/zhaoxin.o
+  CC      mm/mmu_gather.o
+  CC      fs/fs_context.o
+  CC      kernel/capability.o
+  CC      lib/vsprintf.o
+  CC      mm/mprotect.o
+  CC      arch/x86/kernel/irqinit.o
+  CC      arch/x86/kernel/irq_work.o
+  CC      kernel/ptrace.o
+  CC      kernel/time/posix-clock.o
+  CC      lib/win_minmax.o
+  CC      arch/x86/kernel/cpu/vortex.o
+  CC      kernel/user.o
+  CC      kernel/time/itimer.o
+  CC      arch/x86/kernel/probe_roms.o
+  CC      fs/fs_parser.o
+  CC      kernel/time/clockevents.o
+  CC      kernel/signal.o
+  CC      arch/x86/kernel/sys_ia32.o
+  CC      mm/mremap.o
+  CC      kernel/sys.o
+  CC      lib/xarray.o
+  CC      lib/lockref.o
+  CC      mm/msync.o
+  CC      fs/fsopen.o
+  AR      kernel/futex/built-in.a
+  CC      kernel/time/tick-common.o
+  CC      mm/page_vma_mapped.o
+  CC      lib/bcd.o
+  CC      kernel/time/vsyscall.o
+  CC      arch/x86/kernel/bootflag.o
+  CC      kernel/umh.o
+  CC      mm/pagewalk.o
+  CC      fs/init.o
+  CC      arch/x86/kernel/e820.o
+  CC      lib/sort.o
+  CC      lib/parser.o
+  CC      fs/kernel_read_file.o
+  CC      lib/debug_locks.o
+  CC      lib/random32.o
+  CC      arch/x86/kernel/pci-dma.o
+  CC      mm/pgtable-generic.o
+  CC      kernel/workqueue.o
+  CC      fs/mnt_idmapping.o
+  CC      fs/remap_range.o
+  CC      lib/kasprintf.o
+  CC      lib/bust_spinlocks.o
+  CC      arch/x86/kernel/quirks.o
+  CC      fs/pidfs.o
+  CC      kernel/pid.o
+  CC      mm/rmap.o
+  CC      fs/nsfs.o
+  CC      kernel/task_work.o
+  CC      lib/bitmap.o
+  CC      kernel/extable.o
+  CC      fs/file_attr.o
+  CC      arch/x86/kernel/kdebugfs.o
+  CC      mm/vmalloc.o
+  CC      mm/vma.o
+  CC      fs/fserror.o
+  CC      kernel/params.o
+  CC      lib/scatterlist.o
+  AR      io_uring/built-in.a
+  CC      mm/vma_exec.o
+  CC      mm/page_alloc.o
+  AR      drivers/base/built-in.a
+  AR      drivers/built-in.a
+  CC      fs/nullfs.o
+  CC      kernel/kthread.o
+  CC      arch/x86/kernel/alternative.o
+  CC      mm/page_frag_cache.o
+  CC      fs/eventpoll.o
+  CC      mm/init-mm.o
+  CC      kernel/sys_ni.o
+  CC      kernel/nsproxy.o
+  CC      kernel/nstree.o
+  CC      fs/anon_inodes.o
+  CC      lib/list_sort.o
+  CC      arch/x86/kernel/i8253.o
+  CC      fs/signalfd.o
+  CC      kernel/nscommon.o
+  CC      lib/uuid.o
+  CC      fs/timerfd.o
+  CC      mm/memblock.o
+  CC      fs/eventfd.o
+  CC      arch/x86/kernel/hw_breakpoint.o
+  CC      kernel/notifier.o
+  CC      lib/iov_iter.o
+  AR      block/built-in.a
+  CC      mm/slub.o
+  CC      lib/clz_ctz.o
+  CC      fs/aio.o
+  CC      kernel/ksysfs.o
+  CC      kernel/cred.o
+  CC      arch/x86/kernel/tsc.o
+  CC      arch/x86/kernel/tsc_msr.o
+  CC      fs/locks.o
+  CC      kernel/reboot.o
+  CC      lib/bsearch.o
+  CC      fs/coredump.o
+  CC      kernel/async.o
+  AR      kernel/time/built-in.a
+  CC      lib/find_bit.o
+  CC      lib/llist.o
+  CC      mm/madvise.o
+  CC      fs/fhandle.o
+  CC      mm/dmapool.o
+  CC      arch/x86/kernel/io_delay.o
+  CC      kernel/range.o
+  CC      mm/early_ioremap.o
+  CC      arch/x86/kernel/rtc.o
+  CC      arch/x86/kernel/resource.o
+  CC      lib/lwq.o
+  AS      arch/x86/kernel/irqflags.o
+  CC      kernel/smpboot.o
+  CC      kernel/ucount.o
+  CC      kernel/regset.o
+  CC      lib/memweight.o
+  CC      mm/secretmem.o
+  CC      lib/kfifo.o
+  CC      arch/x86/kernel/static_call.o
+  CC      lib/percpu-refcount.o
+  CC      lib/rhashtable.o
+  CC      arch/x86/kernel/process.o
+  CC      kernel/ksyms_common.o
+  CC      lib/base64.o
+  CC      lib/once.o
+  CC      kernel/groups.o
+  CC      arch/x86/kernel/ptrace.o
+  CC      lib/refcount.o
+  CC      lib/rcuref.o
+  CC      arch/x86/kernel/tls.o
+  CC      kernel/dma.o
+  CC      lib/usercopy.o
+  CC      kernel/up.o
+  CC      kernel/uid16.o
+  CC      kernel/kallsyms.o
+  CC      kernel/irq_work.o
+  CC      lib/errseq.o
+  CC      lib/bucket_locks.o
+  CC      kernel/static_call.o
+  CC      arch/x86/kernel/step.o
+  CC      arch/x86/kernel/i8237.o
+  CC      kernel/iomem.o
+  CC      arch/x86/kernel/stacktrace.o
+  CC      lib/generic-radix-tree.o
+  CC      kernel/rseq.o
+  CC      arch/x86/kernel/reboot.o
+  CC      lib/bitmap-str.o
+  CC      arch/x86/kernel/tsc_sync.o
+  CC      lib/string_helpers.o
+  CC      lib/hexdump.o
+  CC      lib/kstrtox.o
+  CC      lib/iomap.o
+  CC      lib/iomap_copy.o
+  CC      arch/x86/kernel/trace_clock.o
+  CC      lib/bitrev.o
+  CC      lib/devres.o
+  CC      arch/x86/kernel/doublefault_32.o
+  CC      lib/syscall.o
+  CC      lib/strncpy_from_user.o
+  CC      arch/x86/kernel/early_printk.o
+  CC      lib/strnlen_user.o
+  CC      arch/x86/kernel/pcspeaker.o
+  CC      lib/sbitmap.o
+  CC      arch/x86/kernel/perf_regs.o
+  CC      arch/x86/kernel/umip.o
+  CC      arch/x86/kernel/unwind_frame.o
+  CC      lib/group_cpus.o
+  LDS     arch/x86/kernel/vmlinux.lds
+  AR      lib/built-in.a
+  AR      fs/built-in.a
+  AR      lib/lib.a
+  AR      mm/built-in.a
+  AR      kernel/events/built-in.a
+  AR      kernel/built-in.a
+  CC      arch/x86/kernel/cpu/capflags.o
+  AR      arch/x86/kernel/cpu/built-in.a
+  AR      arch/x86/kernel/built-in.a
+  AR      arch/x86/built-in.a
+  AR      built-in.a
+  AR      vmlinux.a
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.vmlinux_o include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=
+  LD      vmlinux.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.modpost include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=
+  MODPOST vmlinux.symvers
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.vmlinux include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=
+  CC      .vmlinux.export.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./init
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=init
+scripts/Makefile.build:438: real-obj-y=init/main.o init/version.o init/do_mounts.o init/noinitramfs.o init/calibrate.o init/init_task.o
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=     init/main.o init/version.o init/do_mounts.o init/noinitramfs.o init/calibrate.o init/init_task.o  
+scripts/Makefile.build:446: =======================
+  UPD     include/generated/utsversion.h
+  CC      init/version-timestamp.o
+  KSYMS   .tmp_vmlinux0.kallsyms.S
+  AS      .tmp_vmlinux0.kallsyms.o
+  LD      .tmp_vmlinux1
+  NM      .tmp_vmlinux1.syms
+  KSYMS   .tmp_vmlinux1.kallsyms.S
+  AS      .tmp_vmlinux1.kallsyms.o
+  LD      .tmp_vmlinux2
+  NM      .tmp_vmlinux2.syms
+  KSYMS   .tmp_vmlinux2.kallsyms.S
+  AS      .tmp_vmlinux2.kallsyms.o
+  LD      vmlinux.unstripped
+  NM      System.map
+  SORTTAB vmlinux.unstripped
+  OBJCOPY vmlinux
+  GEN     modules.builtin.modinfo
+  GEN     modules.builtin
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/boot
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/boot
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/boot/vmlinux.bin arch/x86/boot/setup.bin arch/x86/boot/setup.elf arch/x86/boot/bzImage arch/x86/boot/fdimage arch/x86/boot/fdimage144 arch/x86/boot/fdimage288 arch/x86/boot/image.iso arch/x86/boot/hdimage arch/x86/boot/a20.o arch/x86/boot/bioscall.o arch/x86/boot/cmdline.o arch/x86/boot/copy.o arch/x86/boot/cpu.o arch/x86/boot/cpuflags.o arch/x86/boot/cpucheck.o arch/x86/boot/early_serial_console.o arch/x86/boot/edd.o arch/x86/boot/header.o arch/x86/boot/main.o arch/x86/boot/memory.o arch/x86/boot/pm.o arch/x86/boot/pmjump.o arch/x86/boot/printf.o arch/x86/boot/regs.o arch/x86/boot/string.o arch/x86/boot/tty.o arch/x86/boot/video.o arch/x86/boot/video-mode.o arch/x86/boot/version.o arch/x86/boot/video-vga.o arch/x86/boot/video-vesa.o arch/x86/boot/video-bios.o arch/x86/boot/cpustr.h arch/x86/boot/zoffset.h arch/x86/boot/mtools.conf       
+scripts/Makefile.build:446: =======================
+  CC      arch/x86/boot/a20.o
+  CC      arch/x86/boot/cmdline.o
+  AS      arch/x86/boot/bioscall.o
+  AS      arch/x86/boot/copy.o
+  HOSTCC  arch/x86/boot/mkcpustr
+  CC      arch/x86/boot/cpuflags.o
+  CC      arch/x86/boot/cpucheck.o
+  CC      arch/x86/boot/early_serial_console.o
+  CC      arch/x86/boot/edd.o
+scripts/Kbuild.include:66: MAKEFILE_LIST=scripts/Makefile.build include/config/auto.conf scripts/Kbuild.include
+scripts/Kbuild.include:67: src=./arch/x86/boot/compressed
+  CC      arch/x86/boot/main.o
+  CC      arch/x86/boot/memory.o
+  CC      arch/x86/boot/pm.o
+  AS      arch/x86/boot/pmjump.o
+  CC      arch/x86/boot/printf.o
+  CC      arch/x86/boot/regs.o
+  CC      arch/x86/boot/string.o
+  CC      arch/x86/boot/tty.o
+  CC      arch/x86/boot/video.o
+  CC      arch/x86/boot/video-mode.o
+  CC      arch/x86/boot/version.o
+  CC      arch/x86/boot/video-vga.o
+  CC      arch/x86/boot/video-vesa.o
+  CC      arch/x86/boot/video-bios.o
+scripts/Makefile.build:436: =======================
+scripts/Makefile.build:437: obj=arch/x86/boot/compressed
+scripts/Makefile.build:438: real-obj-y=
+scripts/Makefile.build:439: subdir-builtin=
+scripts/Makefile.build:445: targets=arch/x86/boot/compressed/vmlinux arch/x86/boot/compressed/vmlinux.bin arch/x86/boot/compressed/vmlinux.bin.gz arch/x86/boot/compressed/vmlinux.bin.bz2 arch/x86/boot/compressed/vmlinux.bin.lzma arch/x86/boot/compressed/vmlinux.bin.xz arch/x86/boot/compressed/vmlinux.bin.lzo arch/x86/boot/compressed/vmlinux.bin.lz4 arch/x86/boot/compressed/vmlinux.bin.zst arch/x86/boot/compressed/../voffset.h arch/x86/boot/compressed/vmlinux.lds arch/x86/boot/compressed/kernel_info.o arch/x86/boot/compressed/head_32.o arch/x86/boot/compressed/misc.o arch/x86/boot/compressed/string.o arch/x86/boot/compressed/cmdline.o arch/x86/boot/compressed/error.o arch/x86/boot/compressed/piggy.o arch/x86/boot/compressed/cpuflags.o arch/x86/boot/compressed/early_serial_console.o arch/x86/boot/compressed/vmlinux.bin.all arch/x86/boot/compressed/vmlinux.relocs arch/x86/boot/compressed/piggy.S       
+scripts/Makefile.build:446: =======================
+  LDS     arch/x86/boot/compressed/vmlinux.lds
+  AS      arch/x86/boot/compressed/kernel_info.o
+  AS      arch/x86/boot/compressed/head_32.o
+  VOFFSET arch/x86/boot/compressed/../voffset.h
+  CC      arch/x86/boot/compressed/string.o
+  CC      arch/x86/boot/compressed/cmdline.o
+  CPUSTR  arch/x86/boot/cpustr.h
+  CC      arch/x86/boot/compressed/error.o
+  OBJCOPY arch/x86/boot/compressed/vmlinux.bin
+  HOSTCC  arch/x86/boot/compressed/mkpiggy
+  CC      arch/x86/boot/compressed/cpuflags.o
+  CC      arch/x86/boot/compressed/early_serial_console.o
+  CC      arch/x86/boot/cpu.o
+  GZIP    arch/x86/boot/compressed/vmlinux.bin.gz
+  CC      arch/x86/boot/compressed/misc.o
+  MKPIGGY arch/x86/boot/compressed/piggy.S
+  AS      arch/x86/boot/compressed/piggy.o
+  LD      arch/x86/boot/compressed/vmlinux
+  ZOFFSET arch/x86/boot/zoffset.h
+  OBJCOPY arch/x86/boot/vmlinux.bin
+  AS      arch/x86/boot/header.o
+  LD      arch/x86/boot/setup.elf
+  OBJCOPY arch/x86/boot/setup.bin
+  BUILD   arch/x86/boot/bzImage
+Kernel: arch/x86/boot/bzImage is ready  (#99)
